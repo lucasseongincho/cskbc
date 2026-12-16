@@ -1,20 +1,20 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "콜로라도스프링스한인침례교회",
+  description: "콜로라도스프링스한인침례교회 홈페이지에 오신것을 환영합니다.",
+  icons: { icon: "/sites/cskbc/favicon.ico" },
+  openGraph: {
+    type: "website",
+    title: "콜로라도스프링스한인침례교회",
+    description: "콜로라도스프링스한인침례교회 홈페이지에 오신것을 환영합니다.",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
@@ -23,11 +23,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="ko" suppressHydrationWarning>
+      <body>{children}</body>
     </html>
   );
 }

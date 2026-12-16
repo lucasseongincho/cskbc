@@ -1,0 +1,113 @@
+@font-face{font-family:"Pretendard";font-weight:400;src:url(/sites/cskbc/fonts/Pretendard-Regular.woff2) format("woff2");}
+@font-face{font-family:"Pretendard";font-weight:600;src:url(/sites/cskbc/fonts/Pretendard-SemiBold.woff2) format("woff2");}
+@font-face{font-family:"Pretendard";font-weight:700;src:url(/sites/cskbc/fonts/Pretendard-Bold.woff2) format("woff2");}
+@font-face{font-family:"Nanum Gothic";font-weight:400;src:url(/sites/cskbc/fonts/NanumGothic-Regular.woff2) format("woff2");}
+
+
+html, body, p, ul, li{ margin:0; padding:0; }
+
+.emailRefusalWrap{position:relative; float:left;width:380px; font-family: 'NanumGothic','Nanum Gothic';}
+.closeBtn{position:absolute; right:10px; top:10px; cursor:pointer;}
+.emailRefusalTit{position:relative; float:left; width:100%; height:50px; text-indent:10px; line-height:50px; vertical-align:middle; color:#ffffff; font-weight:600; background:url(/sites/cskbc/core/public/images/emailRefusal/titBG.jpg);}
+
+
+.emailFix{
+	position:relative;
+	width:100%;
+	height:100dvh;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+
+}
+
+.emailWrap{
+	font-family:'Pretendard';
+	width:550px;
+
+	display:flex;
+	flex-direction:column;
+	background:#fff;
+	border-radius:20px;
+	background: #FFF;
+	padding:25px;
+	box-sizing:border-box;
+	box-shadow: 126px 51px 38px 0 rgba(0, 0, 0, 0.00), 80px 33px 35px 0 rgba(0, 0, 0, 0.01), 45px 18px 29px 0 rgba(0, 0, 0, 0.05), 20px 8px 22px 0 rgba(0, 0, 0, 0.09), 5px 2px 12px 0 rgba(0, 0, 0, 0.10);
+}
+
+.emailWrap > header{
+	position:relative;
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	font-size:24px;
+	margin-bottom:10px;
+}
+.emailWrap > section{
+	flex:1;
+	font-size:14px;
+
+}
+.emailWrap h1{
+	line-height:1.2;
+	font-size:18px;
+	margin:0;
+	padding:0;
+	margin-top:20px;
+	margin-bottom:10px;
+}
+.emailWrap ul{
+	list-style:none;
+	display:flex;
+	flex-direction:column;
+	gap:10px;
+	margin-top:20px;
+
+}
+.emailWrap ul li{
+	display:flex;
+	border-bottom:1px dashed #d2d2d2;
+	margin-bottom:5px;
+	padding-bottom:5px;
+	line-height:1.2;
+}
+.emailWrap ul li:last-child{
+border:none}
+.emailWrap ul li > b{
+	display:inline-block;
+	min-width:40px;
+}
+.emailWrap h2{
+	line-height:1;
+	font-size:16px;
+	margin:0;
+	padding:0;
+	font-weight:normal;
+}
+
+
+@media all and (max-width:550px){
+	.emailWrap{
+		width:400px;
+
+		box-shadow:none;
+		padding:20px;
+	}
+}
+
+@media all and (max-width:480px){
+	.emailWrap{
+		width:380px;
+
+		box-shadow:none;
+		padding:20px;
+	}
+}
+
+.layerCloseBtn{
+	cursor:pointer;
+	transition:all 0.2s;
+}
+.layerCloseBtn:hover{
+	filter: invert(29%) sepia(95%) saturate(2252%) hue-rotate(353deg) brightness(96%) contrast(101%);
+}
