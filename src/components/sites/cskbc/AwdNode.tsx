@@ -60,12 +60,12 @@ function textCss(s: TextStyle): CSSProperties {
   };
 }
 
-/** Links to pages outside this clone open on the source site. */
 function isExternal(href: string) {
   return /^https?:/.test(href);
 }
 
-function Anchor({
+/** Plain links: every page is a full load, as on the source site (reveal and zoom scripts run per page). */
+export function Anchor({
   href,
   target,
   children,

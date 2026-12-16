@@ -7,10 +7,24 @@ iframe of `/main/main.html`, a page built with the anyline "awdDisplay" page bui
 
 | Source | Local | Owner |
 | --- | --- | --- |
-| `http://www.cskbc.org/` → `/main/main.html` | `/` | `src/app/page.tsx` → `src/components/sites/cskbc/CskbcHome.tsx` |
+| `http://www.cskbc.org/` → `/main/main.html` | `/` | `src/app/page.tsx` → `CskbcHome.tsx` |
+| `/main/sub.html?pageCode=N` | `/page/N` | `src/app/page/[code]/page.tsx` → `routes.tsx` / `SubPage.tsx` |
+| `/main/sub.html?pageCode=N&page=P` (board lists) | `/page/N/list/P` | `src/app/page/[code]/list/[n]/page.tsx` |
+| `…Mode=view&boardID=wwwN&num=M`, `…pageCode=N&num=M&Mode=view` | `/page/N/M` | `src/app/page/[code]/[num]/page.tsx` |
+| `/main/sub.html?mstrCode=X` | first page of that section | link rewrite in `scripts/cskbc-convert.py` (`MSTR_FIRST`) |
 
-Every other page (`/main/sub.html?...`, board posts, login, join) is out of scope; links keep
-pointing at the source site.
+Old page codes that redirect or fail on the source are mapped: 4 → 10 (Staffs), 25 → 67 (목장모임),
+11 → 52 (주일학교). Member pages (로그인 10001, 회원가입 10003) are not cloned and their icons are removed.
+No link points at cskbc.org any more; the only remaining mentions are plain text (a heading on the
+home page and the domain named in the privacy policy).
+
+Page kinds (`site.ts` → `pageKind`):
+
+- **content** (page builder, `pages.json`): 1, 2, 3, 5, 16, 17, 30. Pages 74, 59–63 and 67 are empty on the source too.
+- **staff** 10 (people module), **map** 18 (Google Maps embed + address rows).
+- **boards** (one-time copy, `src/content/cskbc/boards.json` + `posts/<code>/<num>.json`):
+  table 31, 34, 52 (32, 33, 65, 66 are empty), album 36, webzine 46.
+- **sermons / videos** (YouTube embeds): 26, 53, 55, 56, 57, 39 (58 is empty).
 
 ## How the source renders
 
@@ -38,16 +52,37 @@ NotoSansKrRegular 400/500/700, and Pretendard for the policy popups.
 
 Blue `#3560A2`, orange `#FFA801`, tan `#DAB774`, navy `#2D4363`, text `#3B3B3B`, rule lines `#CED0D2` / `#CFCFCF`.
 
+## Inner pages on the source
+
+- `sub.html` calls `awdDisplay("0","sub",1200)`: the same layout endpoint with `pageType=sub` returns the
+  header and footer sections around a `===--SUB--===` slot. Desktop body: left menu (365px, widget
+  leftMenu/024) + content (835px) with a title bar (conTitle/005). Tablet/mobile replace both with an
+  orange breadcrumb bar (headMenu/008).
+- Content pages POST `/core/xml/awc/awcDisplay.xml.html` (`action=getXML&pageKey=0&pageCode=N&deviceType=P|M`).
+  Tablet uses the desktop data scaled to 770px; mobile data is scaled to 370px.
+- Sermon details come from `/core/xml/vod/vodInfo.xml.html` (`pageCode, num, vodType=1`): YouTube URL,
+  title, scripture, preacher, date, thumbnail.
+- Author names and staff details are encrypted in the HTML (anySecure) and decoded in the browser, so they
+  were read from the rendered pages (`authors.txt`, `staff.json`).
+
 ## Regenerating data and assets
 
-1. Save the three layout responses as `p.xml`, `t.xml`, `m.xml`, and the `menu.xml.html` response (`action=getMenu`) as `menu.xml`, all in one folder.
-2. Run `python -I scripts/cskbc-convert.py <folder> src/components/sites/cskbc/layout.json`. It fetches the widget CSS, slideshow and animation files, and lists the assets in `layout.json.assets`.
+1. Save the three layout responses as `p.xml`, `t.xml`, `m.xml`, the `pageType=sub` responses as `sub_p.xml`,
+   `sub_t.xml`, `sub_m.xml`, content pages as `awc/<code>_<P|M>.xml`, and the `menu.xml.html` response
+   (`action=getMenu`) as `menu.xml`, all in one folder.
+2. Run `python -I scripts/cskbc-convert.py <folder> src/components/sites/cskbc`. It writes `layout.json`,
+   `frame.json` and `pages.json`, fetches the widget CSS, slideshow and animation files, and lists the assets in `layout.json.assets`.
 3. Download each path in `assets` from `http://www.cskbc.org<path>` to `public/sites/cskbc<path>`.
-4. `scripts/cskbc-policy-pages.py <in.html> <out.html>` localizes `/core/public/privacy_2025.html` and `emailRefusal_2025.html`.
+4. Boards: save every list page (`list_<code>_<page>.html`), post (`view_<code>_<num>.html`) and sermon info
+   (`vod_<code>_<num>.xml`), download the `/user/saveDir` images they reference, then run
+   `python -I scripts/cskbc-boards.py <crawl> <images> .`. Images are resized (posts ≤800px, thumbnails ≤480px) and saved as WebP.
+5. `scripts/cskbc-policy-pages.py <in.html> <out.html>` localizes `/core/public/privacy_2025.html` and `emailRefusal_2025.html`.
 
 ## Known differences
 
 - Gallery tiles: the source picks a random photo per post on each load (see above).
 - Sitemap: the source's sitemap iframe renders collapsed in Chrome, showing only the header bar. The clone shows the full menu list, which is what the source's own markup contains. On screens ≤1000px the clone shows a simplified 320px side panel in place of the source's `sitemapMobile.html`.
 - The slideshow easing is approximated with CSS `ease-in-out`.
-- The login and join icons link to the source site.
+- Board and sermon search boxes, list-style toggles, comments, 추천, SNS share buttons and attachment
+  downloads are left out (the copy is static; attachments were not downloadable for visitors anyway).
+- Post images are resized to 800px wide WebP to keep the repository small.

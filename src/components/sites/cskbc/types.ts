@@ -176,3 +176,73 @@ export interface SiteData {
   menu: MenuItem[];
   assets: string[];
 }
+
+/** Inner-page frame: header and footer sections around the page body (`frame.json`). */
+export interface Frame {
+  width: number;
+  header: Section[];
+  footer: Section[];
+  anims: Record<string, Anim>;
+}
+
+/** Background strip of a content page (top, repeating middle, bottom images). */
+export interface AwcBackground {
+  image: string;
+  repeat: string;
+  left?: string;
+  top?: string;
+  right?: string;
+  bottom?: string;
+  width?: string;
+  height?: string;
+}
+
+/** Content page built with the page builder (`pages.json`), desktop (P) or mobile (M). */
+export interface AwcPage {
+  width: number;
+  height: number;
+  bgs: AwcBackground[];
+  items: LayoutNode[];
+}
+
+export interface TablePost {
+  num: number;
+  no: string;
+  title: string;
+  author: string;
+  date: string;
+  views?: number;
+}
+
+export interface AlbumPost {
+  num: number;
+  title: string;
+  author: string;
+  date: string;
+  thumb: string | null;
+  excerpt?: string;
+}
+
+export interface VodPost {
+  num: number;
+  no: string;
+  title: string;
+  word: string;
+  preacher: string;
+  date: string;
+  youtube: string | null;
+  video: string | null;
+  thumb: string | null;
+}
+
+export type Board =
+  | { kind: "table"; posts: TablePost[] }
+  | { kind: "album" | "webzine"; posts: AlbumPost[] }
+  | { kind: "vod"; posts: VodPost[] };
+
+export type BoardIndex = Record<string, Board>;
+
+export interface StaffCategory {
+  name: string;
+  people: { photo: string | null; name: string; info: string }[];
+}

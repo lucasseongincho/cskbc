@@ -1,0 +1,127 @@
+[
+ {
+  "people": [
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/59_img_1735864243.webp",
+    "name": "정병인 (Byung-In Jung)",
+    "info": "담임목사 (Senior Pastor)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/79_img_1738868031.webp",
+    "name": "정영희 (Young-Hee Jung)",
+    "info": "사모 / 교육 및 상담 (Education and Biblical Counseling)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/61_img_1738532722.webp",
+    "name": "한기호 (Peter Han)",
+    "info": "전도사 (Children Ministry Pastor)"
+   }
+  ],
+  "name": "교역자"
+ },
+ {
+  "people": [
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/18_img_1737730317.webp",
+    "name": "김원형 (Won Kim)",
+    "info": "안수집사 (Ordained Deacon)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/21_img_1737730684.webp",
+    "name": "이희준 (Jack Lee)",
+    "info": "집사 (Deacon)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/63_img_1770583766.webp",
+    "name": "주희정 (Hee-Jung Joo)",
+    "info": "집사 (Deaconess)"
+   }
+  ],
+  "name": "청지기"
+ },
+ {
+  "people": [
+   {
+    "photo": null,
+    "name": "제임스 리 (James Lee)",
+    "info": "남선교회장 (President of Men's Missionary Group)"
+   }
+  ],
+  "name": "남선교회"
+ },
+ {
+  "people": [
+   {
+    "photo": null,
+    "name": "김주란 (Joo-Ran Kim)",
+    "info": "여선교회장 (President of Women's Missionary Group)"
+   }
+  ],
+  "name": "여선교회"
+ },
+ {
+  "people": [
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/67_img_1770584149.webp",
+    "name": "이경숙 (Kyung-Sook Lee)",
+    "info": "예배부 부장 (Director of Worship Department )"
+   },
+   {
+    "photo": null,
+    "name": "봉미아 (Mia Pong)",
+    "info": "새가족부 부장 (Director of New Family Department)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/69_img_1737861575.webp",
+    "name": "김사라 (Sarah Kim)",
+    "info": "교육부 부장 (Director of Education Department)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/70_img_1738525411.webp",
+    "name": "강혜석 (Karen Baker)",
+    "info": "찬양부 부장 (Director of Praise Department)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/73_img_1737922740.webp",
+    "name": "이승훈 (Seunghoon Lee)",
+    "info": "미디어부 부장 (Director of Media Team)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/74_img_1770584097.webp",
+    "name": "주희정 (Hee-Jung Joo)",
+    "info": "재정부 부장 (Director of Finance Department)"
+   }
+  ],
+  "name": "부서장"
+ },
+ {
+  "people": [
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/75_img_1737730698.webp",
+    "name": "이희준 (Jack Lee)",
+    "info": "집사 (Deacon)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/76_img_1737755734.webp",
+    "name": "신선남 (Sun N. Potter)",
+    "info": "집사 (Deaconess)"
+   }
+  ],
+  "name": "감사위원"
+ },
+ {
+  "people": [
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/77_img_1737730710.webp",
+    "name": "이희준 (Jack Lee)",
+    "info": "집사 (Deacon)"
+   },
+   {
+    "photo": "/sites/cskbc/user/saveDir/people/78_img_1737730817.webp",
+    "name": "주미순 (Mi-Sun Haynes)",
+    "info": "집사 (Deaconess)"
+   }
+  ],
+  "name": "통역위원"
+ }
+]

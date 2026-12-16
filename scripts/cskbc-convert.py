@@ -1,7 +1,10 @@
 """Convert cskbc.org awdDisplay layout data (P/T/M) into JSON for the Next.js clone.
 
-Usage: python -I convert.py <srcdir> <outjson>
-srcdir holds p.xml, t.xml, m.xml; widget css / slide html is fetched into srcdir/cache.
+Usage: python -I convert.py <srcdir> <outdir>
+srcdir holds p.xml, t.xml, m.xml (home), sub_p.xml, sub_t.xml, sub_m.xml (inner-page frame),
+menu.xml and awc/<pageCode>_<P|M>.xml (inner-page content); widget css / slide html is
+fetched into srcdir/cache. Writes layout.json, frame.json and pages.json into outdir.
+Every link to the old site is rewritten to a route of this app (see `local_route`).
 """
 import hashlib
 import json
@@ -15,6 +18,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 ORIGIN = "http://www.cskbc.org"
 SRC = sys.argv[1]
 OUT = sys.argv[2]
+from urllib.parse import parse_qs, urlsplit
 CACHE = os.path.join(SRC, "cache")
 os.makedirs(CACHE, exist_ok=True)
 ASSETS: set[str] = set()
@@ -63,10 +67,40 @@ def asset(url: str) -> str:
     return url
 
 
+# First page of each top-level menu (the old site's mstrCode landing pages).
+MSTR_FIRST = {"1": "1", "2": "5", "4": "26", "11": "59", "5": "30", "6": "34"}
+# Old pageCodes that redirect or no longer exist on the source site.
+PAGE_ALIAS = {"4": "10", "25": "67", "11": "52"}
+# Member pages (login / sign-up) are not part of the clone.
+REMOVED_PAGES = {"10001", "10002", "10003"}
+
+
+def local_route(href: str) -> str | None:
+    """Map an old cskbc.org URL to this app's route; return other URLs unchanged."""
+    u = urlsplit(href)
+    host = (u.netloc or "").lower()
+    if host and host not in ("www.cskbc.org", "cskbc.org"):
+        return href
+    path = u.path
+    if path in ("", "/", "/main/main.html", "main.html", "/main/"):
+        return "/"
+    if path.endswith("sub.html"):
+        q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        if q.get("Mode") == "view" and q.get("num"):
+            code = q.get("pageCode") or q.get("boardID", "").replace("www", "")
+            return f"/page/{code}/{q['num']}"
+        if q.get("pageCode"):
+            code = PAGE_ALIAS.get(q["pageCode"], q["pageCode"])
+            return None if code in REMOVED_PAGES else f"/page/{code}"
+        if q.get("mstrCode") in MSTR_FIRST:
+            return f"/page/{MSTR_FIRST[q['mstrCode']]}"
+    return href
+
+
 def link(href: str | None) -> str | None:
     if not href:
         return None
-    href = href.strip()
+    href = href.strip().replace("\ufeff", "")
     m = re.match(r"javascript:pageMove\('(.*?)'\)", href)
     if m:
         href = m.group(1)
@@ -78,9 +112,11 @@ def link(href: str | None) -> str | None:
         if "emailRefusal" in href:
             return "#email-refusal"
         return None
-    if href.startswith("/"):
-        href = ORIGIN + href
-    return href
+    if href.startswith("mailto:"):
+        return "mailto:" + href[7:].strip().rstrip(";")
+    if href.startswith("tel:"):
+        return href
+    return local_route(href)
 
 
 def css_rules(css: str) -> dict[str, dict[str, str]]:
@@ -191,6 +227,8 @@ def leaf_content(inner: Tag, anim_cls: str | None):
             links = []
             for a in inner.select(f".awd_hLink_Wrap_{sfx} a"):
                 img = a.find("img")
+                if link(a.get("href")) is None and "siteMapOpen" not in (a.get("href") or ""):
+                    continue  # 로그인 / 회원가입 (member pages are not cloned)
                 links.append({"href": link(a.get("href")), "icon": asset(img.get("src")) if img else None, "label": a.get_text().strip()})
             return {
                 "type": "homeLink",
@@ -214,6 +252,8 @@ def leaf_content(inner: Tag, anim_cls: str | None):
     img = inner.find("img")
     p = inner.find("p")
     if img and not p:
+        if re.sub(r"\?.*$", "", img.get("src", "")).endswith("/"):
+            return None  # empty image slot
         a = inner.find("a")
         return {"type": "image", "src": asset(img.get("src")), "href": link(a.get("href")) if a else None, "target": a.get("target") if a else None}
     if p:
@@ -303,7 +343,7 @@ def element(div: Tag) -> dict | None:
         for c in first.children:
             if not isinstance(c, Tag):
                 continue
-            if "awd_elementDiv" in (c.get("class") or []):
+            if "awd_elementDiv" in (c.get("class") or []) or (c.name == "div" and "top:" in (c.get("style") or "") and not c.find("a", recursive=False)):
                 e = element(c)
                 if e:
                     children.append(e)
@@ -329,10 +369,8 @@ def element(div: Tag) -> dict | None:
     return node
 
 
-def layout(path: str) -> dict:
-    raw = open(path, encoding="utf-8").read()
-    bg_html, main_html = raw.split("===--BG--===", 1)
-    soup = BeautifulSoup(main_html, "lxml")
+def sections_of(html: str) -> list:
+    soup = BeautifulSoup(html, "lxml")
     sections = []
     for c in soup.select("div.awd_contain"):
         st = style_map(c.get("style"))
@@ -346,17 +384,60 @@ def layout(path: str) -> dict:
         if st.get("background-color"):
             sec["bg"] = st["background-color"]
         sections.append(sec)
-    width = num(px(style_map(soup.select_one(".awd_setWidth").get("style")).get("width")))
-    return {"width": width, "sections": sections}
+    return sections
+
+
+def page_width(html: str) -> int:
+    m = re.search(r'class="awd_setWidth" style="[^"]*width:\s*(\d+)px', html)
+    return int(m.group(1))
+
+
+def layout(path: str) -> dict:
+    raw = open(path, encoding="utf-8").read()
+    _, main_html = raw.split("===--BG--===", 1)
+    return {"width": page_width(main_html), "sections": sections_of(main_html)}
+
+
+def frame(path: str) -> dict:
+    """Inner-page frame: sections above and below the ===--SUB--=== body slot."""
+    raw = open(path, encoding="utf-8").read()
+    _, main_html = raw.split("===--BG--===", 1)
+    parts = main_html.split("===--SUB--===")
+    return {"width": page_width(main_html), "header": sections_of(parts[0]), "footer": sections_of(parts[-1])}
+
+
+def awc_page(path: str) -> dict | None:
+    raw = open(path, encoding="utf-8").read()
+    soup = BeautifulSoup(raw, "lxml")
+    base = soup.select_one(".awcBaseLayer")
+    st = style_map(base.get("style"))
+    if px(st.get("height")) is None:
+        return None
+    items, bgs = [], []
+    for c in base.find_all("div", recursive=False):
+        cs = style_map(c.get("style"))
+        if "background-image" in cs and cs.get("z-index") == "0":
+            m = re.search(r"url\((.*?)\)", cs["background-image"])
+            bgs.append({k: cs[k] for k in ("left", "top", "right", "bottom", "width", "height") if k in cs} | {"image": asset(m.group(1)), "repeat": cs.get("background-repeat", "repeat")})
+            continue
+        el = element(c)
+        if el:
+            items.append(el)
+    return {"width": num(px(st.get("width"))), "height": num(px(st.get("height"))), "bgs": bgs, "items": items}
 
 
 data = {k: layout(os.path.join(SRC, f"{k.lower()}.xml")) for k in ("P", "T", "M")}
-data["assets"] = sorted(ASSETS)
-with open(OUT, "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, indent=1)
-print("assets", len(ASSETS))
+frames = {k: frame(os.path.join(SRC, f"sub_{k.lower()}.xml")) for k in ("P", "T", "M")}
+pages: dict = {}
+for fn in sorted(os.listdir(os.path.join(SRC, "awc"))):
+    code, dev = fn[:-4].split("_")
+    pg = awc_page(os.path.join(SRC, "awc", fn))
+    if pg:
+        pages.setdefault(code, {})[dev] = pg
 for k in ("P", "T", "M"):
     print(k, data[k]["width"], [(s["minHeight"], len(s["items"])) for s in data[k]["sections"]])
+    print(" frame", [(s["minHeight"], len(s["items"])) for s in frames[k]["header"]], [(s["minHeight"], len(s["items"])) for s in frames[k]["footer"]])
+print("pages", {c: list(v) for c, v in pages.items()})
 
 
 # ---- animations, menu ----
@@ -364,8 +445,8 @@ import base64
 from urllib.parse import unquote
 
 
-def anims(dev: str) -> dict:
-    raw = open(os.path.join(SRC, f"{dev.lower()}.xml"), encoding="utf-8").read()
+def anims(fn: str) -> dict:
+    raw = open(os.path.join(SRC, fn), encoding="utf-8").read()
     m = re.search(r'(/core/aws/animation/animation\.css\.html\?[^"]+)"', raw)
     css = fetch(m.group(1))
     out = {}
@@ -396,9 +477,14 @@ def menu_tree() -> list:
     return [node(d) for d in soup.find_all("depth1") if d.get("isDisplay") != "N" and int(d["mstrCode"]) <= 1000]
 
 
+
 for dev in ("P", "T", "M"):
-    data[dev]["anims"] = anims(dev)
+    data[dev]["anims"] = anims(f"{dev.lower()}.xml")
+    frames[dev]["anims"] = anims(f"sub_{dev.lower()}.xml")
 data["menu"] = menu_tree()
-with open(OUT, "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, indent=1)
+data["assets"] = sorted(ASSETS)
+print("assets", len(ASSETS))
+for name, obj in (("layout", data), ("frame", frames), ("pages", pages)):
+    with open(os.path.join(OUT, f"{name}.json"), "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
 print("menu", [(m["name"], len(m.get("children", []))) for m in data["menu"]])

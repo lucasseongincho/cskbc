@@ -191,7 +191,7 @@
         "w": 510,
         "h": 55,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "[주일예배] 한인침례교회 2026-01-04",
         "style": {
@@ -221,7 +221,7 @@
         "w": 400,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": "본문",
         "text": "이사야 40:31",
         "style": {
@@ -244,7 +244,7 @@
         "w": 160,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "2026년 01월 04일",
         "style": {
@@ -263,7 +263,7 @@
         "w": 160,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "정병인 목사",
         "style": {
@@ -370,7 +370,7 @@
       "w": 200,
       "h": 254,
       "hover": "scale",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=25",
+      "href": "/page/67",
       "target": "_self",
       "type": "group",
       "children": [
@@ -435,7 +435,7 @@
       "w": 200,
       "h": 254,
       "hover": "scale",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=11",
+      "href": "/page/52",
       "target": "_self",
       "type": "group",
       "children": [
@@ -500,7 +500,7 @@
       "w": 200,
       "h": 254,
       "hover": "scale",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=30",
+      "href": "/page/30",
       "target": "_self",
       "type": "group",
       "children": [
@@ -565,7 +565,7 @@
       "w": 200,
       "h": 254,
       "hover": "scale",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=17",
+      "href": "/page/17",
       "target": "_self",
       "type": "group",
       "children": [
@@ -661,7 +661,7 @@
       "h": 120,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38431.png",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=36",
+      "href": "/page/36",
       "target": "_self"
      },
      {
@@ -673,7 +673,7 @@
       "h": 110,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38432.png",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=26",
+      "href": "/page/26",
       "target": "_self"
      },
      {
@@ -698,7 +698,7 @@
       "items": [
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1427&Mode=view",
+        "href": "/page/36/1427",
         "subject": "Elitch Garden",
         "date": "26.05.26",
         "ml": 0.0,
@@ -706,7 +706,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1406_1749265101_2_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1406&Mode=view",
+        "href": "/page/36/1406",
         "subject": "Talent Share Project - Cyber Security",
         "date": "25.06.01",
         "ml": null,
@@ -714,7 +714,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1400_1745907047_13_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1400&Mode=view",
+        "href": "/page/36/1400",
         "subject": "부활절 행사",
         "date": "25.04.28",
         "ml": null,
@@ -722,7 +722,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1399_1745906378_1_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1399&Mode=view",
+        "href": "/page/36/1399",
         "subject": "공용희 성도님 쿠웨이트 파송",
         "date": "25.04.28",
         "ml": null,
@@ -730,7 +730,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1398_1745905918_0_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1398&Mode=view",
+        "href": "/page/36/1398",
         "subject": "윤명순 성도님 침례식",
         "date": "25.04.28",
         "ml": null,
@@ -738,7 +738,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1397_1745905129_4_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1397&Mode=view",
+        "href": "/page/36/1397",
         "subject": "One Big Wednesday Youth Rally",
         "date": "25.04.28",
         "ml": 0.0,
@@ -746,7 +746,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1394_1744048058_14_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1394&Mode=view",
+        "href": "/page/36/1394",
         "subject": "제직세미나",
         "date": "25.04.05",
         "ml": null,
@@ -754,7 +754,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1391_1743381340_6_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1391&Mode=view",
+        "href": "/page/36/1391",
         "subject": "교회대청소",
         "date": "25.03.29",
         "ml": null,
@@ -762,7 +762,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1390_1743296255_5_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1390&Mode=view",
+        "href": "/page/36/1390",
         "subject": "금요찬양예배",
         "date": "25.03.28",
         "ml": null,
@@ -770,7 +770,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1389_1743295937_11_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1389&Mode=view",
+        "href": "/page/36/1389",
         "subject": "Youth Group Lock-In Day",
         "date": "25.03.29",
         "ml": null,
@@ -778,7 +778,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1388_1743011332_26_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1388&Mode=view",
+        "href": "/page/36/1388",
         "subject": "지역군인격려행사",
         "date": "25.03.27",
         "ml": 0.0,
@@ -786,7 +786,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1384_1737478343_0_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1384&Mode=view",
+        "href": "/page/36/1384",
         "subject": "Youth Group Hangout",
         "date": "25.01.22",
         "ml": null,
@@ -794,7 +794,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www52/1381_1717270332_6_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www52&num=1381&Mode=view",
+        "href": "/page/52/1381",
         "subject": "Sunday School (5월 26일)",
         "date": "24.05.26",
         "ml": null,
@@ -802,7 +802,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www52/1380_1717261306_7_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www52&num=1380&Mode=view",
+        "href": "/page/52/1380",
         "subject": "Sunday School (5월 19일)",
         "date": "24.05.19",
         "ml": null,
@@ -810,7 +810,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www52/1377_1716065614_1_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www52&num=1377&Mode=view",
+        "href": "/page/52/1377",
         "subject": "Sunday School (5월 12일)",
         "date": "24.05.12",
         "ml": null,
@@ -840,7 +840,7 @@
       "items": [
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1427&Mode=view",
+        "href": "/page/36/1427",
         "subject": "Elitch Garden",
         "date": "26.05.26",
         "ml": 0.0,
@@ -898,16 +898,6 @@
       "marginLeft": 1.0,
       "links": [
        {
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=10001",
-        "icon": "/sites/cskbc/core/awd/homeLink/019/images/login.png",
-        "label": "로그인"
-       },
-       {
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=10003",
-        "icon": "/sites/cskbc/core/awd/homeLink/019/images/join.png",
-        "label": "회원가입"
-       },
-       {
         "href": "#sitemap",
         "icon": "/sites/cskbc/core/awd/homeLink/019/images/sitemap.png",
         "label": "메뉴"
@@ -943,7 +933,7 @@
       "runs": [
        "EVENT"
       ],
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=46",
+      "href": "/page/46",
       "target": "_parent"
      },
      {
@@ -979,7 +969,7 @@
       "w": 294,
       "h": 352,
       "hover": "scale",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=10",
+      "href": "/page/10",
       "target": "_self",
       "type": "group",
       "children": [
@@ -1104,7 +1094,7 @@
       "w": 328,
       "h": 352,
       "hover": "scale",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=16",
+      "href": "/page/16",
       "target": "_self",
       "type": "group",
       "children": [
@@ -1924,16 +1914,6 @@
       "marginLeft": 1.0,
       "links": [
        {
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=10001",
-        "icon": "/sites/cskbc/core/awd/homeLink/019/images/login.png",
-        "label": "로그인"
-       },
-       {
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=10003",
-        "icon": "/sites/cskbc/core/awd/homeLink/019/images/join.png",
-        "label": "회원가입"
-       },
-       {
         "href": "#sitemap",
         "icon": "/sites/cskbc/core/awd/homeLink/019/images/sitemap.png",
         "label": "메뉴"
@@ -1962,7 +1942,7 @@
       "z": 14,
       "w": 200,
       "h": 254,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=25",
+      "href": "/page/67",
       "target": "_self",
       "type": "group",
       "children": [
@@ -2024,7 +2004,7 @@
       "z": 17,
       "w": 200,
       "h": 254,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=11",
+      "href": "/page/52",
       "target": "_self",
       "type": "group",
       "children": [
@@ -2086,7 +2066,7 @@
       "z": 22,
       "w": 200,
       "h": 254,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=30",
+      "href": "/page/30",
       "target": "_self",
       "type": "group",
       "children": [
@@ -2148,7 +2128,7 @@
       "z": 25,
       "w": 200,
       "h": 254,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=17",
+      "href": "/page/17",
       "target": "_self",
       "type": "group",
       "children": [
@@ -2244,7 +2224,7 @@
         "w": 510,
         "h": 55,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "[주일예배] 한인침례교회 2026-01-04",
         "style": {
@@ -2274,7 +2254,7 @@
         "w": 400,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": "본문",
         "text": "이사야 40:31",
         "style": {
@@ -2297,7 +2277,7 @@
         "w": 160,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "2026년 01월 04일",
         "style": {
@@ -2316,7 +2296,7 @@
         "w": 160,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "정병인 목사",
         "style": {
@@ -2431,7 +2411,7 @@
       "h": 105,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/T/0/image_38886.png",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=36",
+      "href": "/page/36",
       "target": "_self"
      },
      {
@@ -2455,7 +2435,7 @@
       "items": [
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1427&Mode=view",
+        "href": "/page/36/1427",
         "subject": "Elitch Garden",
         "date": "26.05.26",
         "ml": 0.0,
@@ -2463,7 +2443,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1406_1749265101_1_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1406&Mode=view",
+        "href": "/page/36/1406",
         "subject": "Talent Share Project - Cyber Security",
         "date": "25.06.01",
         "ml": null,
@@ -2471,7 +2451,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1400_1745907047_13_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1400&Mode=view",
+        "href": "/page/36/1400",
         "subject": "부활절 행사",
         "date": "25.04.28",
         "ml": null,
@@ -2479,7 +2459,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1399_1745906378_1_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1399&Mode=view",
+        "href": "/page/36/1399",
         "subject": "공용희 성도님 쿠웨이트 파송",
         "date": "25.04.28",
         "ml": 0.0,
@@ -2487,7 +2467,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1398_1745905918_0_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1398&Mode=view",
+        "href": "/page/36/1398",
         "subject": "윤명순 성도님 침례식",
         "date": "25.04.28",
         "ml": null,
@@ -2495,7 +2475,7 @@
        },
        {
         "img": "/sites/cskbc/user/saveDir/board/www36/1397_1745905129_4_thum.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1397&Mode=view",
+        "href": "/page/36/1397",
         "subject": "One Big Wednesday Youth Rally",
         "date": "25.04.28",
         "ml": null,
@@ -2524,7 +2504,7 @@
       "items": [
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1427&Mode=view",
+        "href": "/page/36/1427",
         "subject": "Elitch Garden",
         "date": "26.05.26",
         "ml": 0.0,
@@ -2646,7 +2626,7 @@
       "runs": [
        "EVENT"
       ],
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=46",
+      "href": "/page/46",
       "target": "_parent"
      },
      {
@@ -2675,7 +2655,7 @@
       "h": 82,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/T/0/image_38952.png",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=26",
+      "href": "/page/26",
       "target": "_self"
      }
     ]
@@ -2689,7 +2669,7 @@
       "z": 27,
       "w": 294,
       "h": 352,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=10",
+      "href": "/page/10",
       "target": "_self",
       "type": "group",
       "children": [
@@ -2812,7 +2792,7 @@
       "z": 33,
       "w": 328,
       "h": 352,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=16",
+      "href": "/page/16",
       "target": "_self",
       "type": "group",
       "children": [
@@ -3576,16 +3556,6 @@
         "marginLeft": 1.0,
         "links": [
          {
-          "href": "http://www.cskbc.org/main/sub.html?pageCode=10001",
-          "icon": "/sites/cskbc/core/awd/homeLink/019/images/login.png",
-          "label": "로그인"
-         },
-         {
-          "href": "http://www.cskbc.org/main/sub.html?pageCode=10003",
-          "icon": "/sites/cskbc/core/awd/homeLink/019/images/join.png",
-          "label": "회원가입"
-         },
-         {
           "href": "#sitemap",
           "icon": "/sites/cskbc/core/awd/homeLink/019/images/sitemap.png",
           "label": "메뉴"
@@ -3602,7 +3572,7 @@
       "h": 265,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/M/0/image_39079.png",
-      "href": "http://www.cskbc.org/main/main.html",
+      "href": "/",
       "target": "_self"
      }
     ],
@@ -3652,7 +3622,7 @@
         "w": 360,
         "h": 55,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "[주일예배] 한인침례교회 2026-01-04",
         "style": {
@@ -3682,7 +3652,7 @@
         "w": 300,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": "본문",
         "text": "이사야 40:31",
         "style": {
@@ -3705,7 +3675,7 @@
         "w": 160,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "2026년 01월 04일",
         "style": {
@@ -3724,7 +3694,7 @@
         "w": 160,
         "h": 30,
         "type": "vod",
-        "href": "http://www.cskbc.org/main/sub.html?pageCode=26&Mode=view&num=741&vodType=1",
+        "href": "/page/26/741",
         "label": null,
         "text": "정병인 목사",
         "style": {
@@ -3842,7 +3812,7 @@
       "anim": "39042",
       "w": 200,
       "h": 210,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=25",
+      "href": "/page/67",
       "target": "_self",
       "type": "group",
       "children": [
@@ -3906,7 +3876,7 @@
       "anim": "39046",
       "w": 200,
       "h": 211,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=11",
+      "href": "/page/52",
       "target": "_self",
       "type": "group",
       "children": [
@@ -3970,7 +3940,7 @@
       "anim": "39050",
       "w": 170,
       "h": 210,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=30",
+      "href": "/page/30",
       "target": "_self",
       "type": "group",
       "children": [
@@ -4034,7 +4004,7 @@
       "anim": "39054",
       "w": 200,
       "h": 210,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=17",
+      "href": "/page/17",
       "target": "_self",
       "type": "group",
       "children": [
@@ -4195,7 +4165,7 @@
       "h": 70,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/M/0/image_39037.png",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=36",
+      "href": "/page/36",
       "target": "_self"
      },
      {
@@ -4220,7 +4190,7 @@
       "items": [
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www36&num=1427&Mode=view",
+        "href": "/page/36/1427",
         "subject": "Elitch Garden",
         "date": "26.05.26",
         "ml": 0.0,
@@ -4228,7 +4198,7 @@
        },
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www34&num=1426&Mode=view",
+        "href": "/page/34/1426",
         "subject": "2026-01-04",
         "date": "26.01.04",
         "ml": null,
@@ -4236,7 +4206,7 @@
        },
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www34&num=1425&Mode=view",
+        "href": "/page/34/1425",
         "subject": "2025-12-28",
         "date": "25.12.28",
         "ml": null,
@@ -4244,7 +4214,7 @@
        },
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www34&num=1424&Mode=view",
+        "href": "/page/34/1424",
         "subject": "2025-10-26",
         "date": "25.10.27",
         "ml": 0.0,
@@ -4252,7 +4222,7 @@
        },
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www34&num=1423&Mode=view",
+        "href": "/page/34/1423",
         "subject": "2025-10-19",
         "date": "25.10.19",
         "ml": null,
@@ -4260,7 +4230,7 @@
        },
        {
         "img": "/sites/cskbc/core/aws/board/023/images/noimg.jpg",
-        "href": "http://www.cskbc.org/main/sub.html?boardID=www34&num=1422&Mode=view",
+        "href": "/page/34/1422",
         "subject": "2025-10-12",
         "date": "25.10.12",
         "ml": null,
@@ -4277,7 +4247,7 @@
       "h": 53,
       "type": "image",
       "src": "/sites/cskbc/user/saveDir/awd/M/0/image_39074.png",
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=26",
+      "href": "/page/26",
       "target": "_self"
      },
      {
@@ -4320,7 +4290,7 @@
       "runs": [
        "EVENT"
       ],
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=46",
+      "href": "/page/46",
       "target": "_parent"
      },
      {
@@ -4355,7 +4325,7 @@
       "anim": "39060",
       "w": 162,
       "h": 55,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=10",
+      "href": "/page/10",
       "target": "_self",
       "type": "group",
       "children": [
@@ -4407,7 +4377,7 @@
       "anim": "39063",
       "w": 162,
       "h": 55,
-      "href": "http://www.cskbc.org/main/sub.html?pageCode=16",
+      "href": "/page/16",
       "target": "_self",
       "type": "group",
       "children": [
@@ -4561,7 +4531,7 @@
        "E-MAIL : ",
        {
         "a": "cskbc1984@gmail.com",
-        "href": "mailto:﻿ cskbc1984@gmail.com;"
+        "href": "mailto:cskbc1984@gmail.com"
        }
       ],
       "href": null,
@@ -5072,12 +5042,378 @@
    }
   }
  },
+ "menu": [
+  {
+   "name": "English",
+   "href": "/page/1",
+   "target": "_self",
+   "children": [
+    {
+     "name": "Our Vision",
+     "href": "/page/1",
+     "target": "_self"
+    },
+    {
+     "name": "Time/Location",
+     "href": "/page/2",
+     "target": "_self"
+    },
+    {
+     "name": "What We Believe",
+     "href": "/page/3",
+     "target": "_self"
+    },
+    {
+     "name": "Staffs",
+     "href": "/page/10",
+     "target": "_self"
+    }
+   ]
+  },
+  {
+   "name": "교회소개",
+   "href": "/page/5",
+   "target": "_self",
+   "children": [
+    {
+     "name": "환영합니다.",
+     "href": "/page/5",
+     "target": "_self"
+    },
+    {
+     "name": "교회연혁",
+     "href": "/page/74",
+     "target": "_self"
+    },
+    {
+     "name": "섬기는 분들 (Staffs)",
+     "href": "/page/10",
+     "target": "_self"
+    },
+    {
+     "name": "예배시간 안내",
+     "href": "/page/17",
+     "target": "_self"
+    },
+    {
+     "name": "교회 시설",
+     "href": "/page/16",
+     "target": "_self"
+    },
+    {
+     "name": "찾아 오는 길",
+     "href": "/page/18",
+     "target": "_self"
+    }
+   ]
+  },
+  {
+   "name": "예배와 말씀",
+   "href": "/page/26",
+   "target": "_self",
+   "children": [
+    {
+     "name": "주일예배",
+     "href": "/page/26",
+     "target": "_self"
+    },
+    {
+     "name": "새벽예배",
+     "href": "/page/53",
+     "target": "_self"
+    },
+    {
+     "name": "수요생수예배",
+     "href": "/page/55",
+     "target": "_self"
+    },
+    {
+     "name": "시온성가대",
+     "href": "/page/56",
+     "target": "_self"
+    },
+    {
+     "name": "헵시바 찬양단",
+     "href": "/page/57",
+     "target": "_self"
+    },
+    {
+     "name": "특별예배",
+     "href": "/page/58",
+     "target": "_self"
+    }
+   ]
+  },
+  {
+   "name": "공동체와 양육",
+   "href": "/page/59",
+   "target": "_self",
+   "children": [
+    {
+     "name": "새가족 양육",
+     "href": "/page/59",
+     "target": "_self"
+    },
+    {
+     "name": "바이블 프로젝트",
+     "href": "/page/60",
+     "target": "_self"
+    },
+    {
+     "name": "선교훈련",
+     "href": "/page/61",
+     "target": "_self"
+    },
+    {
+     "name": "부부세미나",
+     "href": "/page/62",
+     "target": "_self"
+    },
+    {
+     "name": "자녀 양육 세미나",
+     "href": "/page/63",
+     "target": "_self"
+    },
+    {
+     "name": "주일학교",
+     "href": "/page/52",
+     "target": "_self"
+    },
+    {
+     "name": "중고등부/Youth",
+     "href": "/page/65",
+     "target": "_self"
+    },
+    {
+     "name": "청년/Young Adult",
+     "href": "/page/66",
+     "target": "_self"
+    },
+    {
+     "name": "목장모임",
+     "href": "/page/67",
+     "target": "_self"
+    }
+   ]
+  },
+  {
+   "name": "선교사역",
+   "href": "/page/30",
+   "target": "_self",
+   "children": [
+    {
+     "name": "선교 현황",
+     "href": "/page/30",
+     "target": "_self"
+    },
+    {
+     "name": "선교 편지",
+     "href": "/page/31",
+     "target": "_self"
+    },
+    {
+     "name": "교회 개척 지원",
+     "href": "/page/32",
+     "target": "_self"
+    },
+    {
+     "name": "단기 선교",
+     "href": "/page/33",
+     "target": "_self"
+    }
+   ]
+  },
+  {
+   "name": "우리들의 이야기",
+   "href": "/page/34",
+   "target": "_self",
+   "children": [
+    {
+     "name": "교회소식",
+     "href": "/page/34",
+     "target": "_self"
+    },
+    {
+     "name": "행사안내",
+     "href": "/page/46",
+     "target": "_self"
+    },
+    {
+     "name": "행사앨범",
+     "href": "/page/36",
+     "target": "_self"
+    },
+    {
+     "name": "행사동영상",
+     "href": "/page/39",
+     "target": "_self"
+    }
+   ]
+  },
+  {
+   "name": "온라인 Live 예배",
+   "href": "https://www.youtube.com/channel/UCF9abQGrMiZly2eM6gmmCmQ",
+   "target": "_blank"
+  }
+ ],
  "assets": [
-  "/core/awd/homeLink/019/images/join.png",
-  "/core/awd/homeLink/019/images/login.png",
   "/core/awd/homeLink/019/images/sitemap.png",
   "/core/aws/board/023/images/noimg.jpg",
   "/core/aws/board/023/images/view.png",
+  "/core/resource/image/bullet/0271.png",
+  "/core/resource/image/bullet/0290.png",
+  "/user/saveDir/awc/1/M/0/imageAnyline_1571.png",
+  "/user/saveDir/awc/1/M/0/imageAnyline_1572.png",
+  "/user/saveDir/awc/1/M/0/imageAnyline_1573.png",
+  "/user/saveDir/awc/1/M/0/image_1570.png",
+  "/user/saveDir/awc/1/M/0/image_1581.png",
+  "/user/saveDir/awc/1/P/0/imageAnyline_1546.png",
+  "/user/saveDir/awc/1/P/0/imageAnyline_1547.png",
+  "/user/saveDir/awc/1/P/0/imageAnyline_1548.png",
+  "/user/saveDir/awc/1/P/0/image_1545.png",
+  "/user/saveDir/awc/1/P/0/image_1556.png",
+  "/user/saveDir/awc/16/M/0/imageAnyline_4928.png",
+  "/user/saveDir/awc/16/M/0/image_4929.png",
+  "/user/saveDir/awc/16/M/0/image_4930.png",
+  "/user/saveDir/awc/16/M/0/image_4931.png",
+  "/user/saveDir/awc/16/M/0/image_4932.png",
+  "/user/saveDir/awc/16/M/0/image_4933.png",
+  "/user/saveDir/awc/16/M/0/image_4934.png",
+  "/user/saveDir/awc/16/M/0/image_4935.png",
+  "/user/saveDir/awc/16/M/0/image_4940.png",
+  "/user/saveDir/awc/16/M/0/image_4941.png",
+  "/user/saveDir/awc/16/M/0/image_4942.png",
+  "/user/saveDir/awc/16/M/0/image_4951.png",
+  "/user/saveDir/awc/16/M/0/image_4955.png",
+  "/user/saveDir/awc/16/M/0/image_4956.png",
+  "/user/saveDir/awc/16/M/0/image_4957.png",
+  "/user/saveDir/awc/16/M/0/image_4958.png",
+  "/user/saveDir/awc/16/P/0/imageAnyline_6460.png",
+  "/user/saveDir/awc/16/P/0/image_6461.png",
+  "/user/saveDir/awc/16/P/0/image_6462.png",
+  "/user/saveDir/awc/16/P/0/image_6463.png",
+  "/user/saveDir/awc/16/P/0/image_6464.png",
+  "/user/saveDir/awc/16/P/0/image_6465.png",
+  "/user/saveDir/awc/16/P/0/image_6466.png",
+  "/user/saveDir/awc/16/P/0/image_6467.png",
+  "/user/saveDir/awc/16/P/0/image_6472.png",
+  "/user/saveDir/awc/16/P/0/image_6474.png",
+  "/user/saveDir/awc/16/P/0/image_6475.png",
+  "/user/saveDir/awc/16/P/0/image_6476.png",
+  "/user/saveDir/awc/16/P/0/image_6479.png",
+  "/user/saveDir/awc/16/P/0/image_6482.png",
+  "/user/saveDir/awc/16/P/0/image_6483.png",
+  "/user/saveDir/awc/16/P/0/image_6486.png",
+  "/user/saveDir/awc/17/M/0/imageAnyline_6675.png",
+  "/user/saveDir/awc/17/M/0/imageAnyline_6676.png",
+  "/user/saveDir/awc/17/M/0/image_6678.png",
+  "/user/saveDir/awc/17/M/0/image_6679.png",
+  "/user/saveDir/awc/17/M/0/image_6682.png",
+  "/user/saveDir/awc/17/M/0/image_6684.png",
+  "/user/saveDir/awc/17/M/0/image_6686.png",
+  "/user/saveDir/awc/17/M/0/image_6688.png",
+  "/user/saveDir/awc/17/M/0/image_6691.png",
+  "/user/saveDir/awc/17/M/0/image_6692.png",
+  "/user/saveDir/awc/17/M/0/image_6694.png",
+  "/user/saveDir/awc/17/M/0/text_6677.png",
+  "/user/saveDir/awc/17/P/0/imageAnyline_6622.png",
+  "/user/saveDir/awc/17/P/0/imageAnyline_6623.png",
+  "/user/saveDir/awc/17/P/0/image_6625.png",
+  "/user/saveDir/awc/17/P/0/image_6626.png",
+  "/user/saveDir/awc/17/P/0/image_6629.png",
+  "/user/saveDir/awc/17/P/0/image_6631.png",
+  "/user/saveDir/awc/17/P/0/image_6633.png",
+  "/user/saveDir/awc/17/P/0/image_6635.png",
+  "/user/saveDir/awc/17/P/0/image_6638.png",
+  "/user/saveDir/awc/17/P/0/image_6639.png",
+  "/user/saveDir/awc/17/P/0/image_6641.png",
+  "/user/saveDir/awc/17/P/0/image_6647.png",
+  "/user/saveDir/awc/17/P/0/text_6624.png",
+  "/user/saveDir/awc/2/M/0/BG_B.jpg",
+  "/user/saveDir/awc/2/M/0/BG_M.jpg",
+  "/user/saveDir/awc/2/M/0/BG_T.jpg",
+  "/user/saveDir/awc/2/M/0/imageAnyline_6748.png",
+  "/user/saveDir/awc/2/M/0/image_6753.png",
+  "/user/saveDir/awc/2/P/0/imageAnyline_6856.png",
+  "/user/saveDir/awc/2/P/0/imageAnyline_6857.png",
+  "/user/saveDir/awc/2/P/0/imageAnyline_6859.png",
+  "/user/saveDir/awc/2/P/0/imageAnyline_6864.png",
+  "/user/saveDir/awc/2/P/0/image_6858.png",
+  "/user/saveDir/awc/2/P/0/image_6867.png",
+  "/user/saveDir/awc/3/M/0/imageAnyline_1964.png",
+  "/user/saveDir/awc/3/M/0/imageAnyline_1966.png",
+  "/user/saveDir/awc/3/M/0/image_1968.png",
+  "/user/saveDir/awc/3/M/0/image_1971.png",
+  "/user/saveDir/awc/3/M/0/image_1974.png",
+  "/user/saveDir/awc/3/M/0/image_1979.png",
+  "/user/saveDir/awc/3/M/0/image_1981.png",
+  "/user/saveDir/awc/3/M/0/image_1983.png",
+  "/user/saveDir/awc/3/M/0/image_1987.png",
+  "/user/saveDir/awc/3/M/0/image_1988.png",
+  "/user/saveDir/awc/3/M/0/image_1993.png",
+  "/user/saveDir/awc/3/M/0/image_1994.png",
+  "/user/saveDir/awc/3/M/0/image_1998.png",
+  "/user/saveDir/awc/3/M/0/image_2000.png",
+  "/user/saveDir/awc/3/M/0/image_2004.png",
+  "/user/saveDir/awc/3/M/0/image_2009.png",
+  "/user/saveDir/awc/3/M/0/image_2010.png",
+  "/user/saveDir/awc/3/M/0/image_2014.png",
+  "/user/saveDir/awc/3/M/0/image_2017.png",
+  "/user/saveDir/awc/3/M/0/image_2021.png",
+  "/user/saveDir/awc/3/M/0/image_2023.png",
+  "/user/saveDir/awc/3/M/0/text_1967.png",
+  "/user/saveDir/awc/3/P/0/imageAnyline_1710.png",
+  "/user/saveDir/awc/3/P/0/imageAnyline_1712.png",
+  "/user/saveDir/awc/3/P/0/image_1714.png",
+  "/user/saveDir/awc/3/P/0/image_1717.png",
+  "/user/saveDir/awc/3/P/0/image_1723.png",
+  "/user/saveDir/awc/3/P/0/image_1724.png",
+  "/user/saveDir/awc/3/P/0/image_1725.png",
+  "/user/saveDir/awc/3/P/0/image_1731.png",
+  "/user/saveDir/awc/3/P/0/image_1733.png",
+  "/user/saveDir/awc/3/P/0/image_1734.png",
+  "/user/saveDir/awc/3/P/0/image_1739.png",
+  "/user/saveDir/awc/3/P/0/image_1742.png",
+  "/user/saveDir/awc/3/P/0/image_1744.png",
+  "/user/saveDir/awc/3/P/0/image_1750.png",
+  "/user/saveDir/awc/3/P/0/image_1752.png",
+  "/user/saveDir/awc/3/P/0/image_1753.png",
+  "/user/saveDir/awc/3/P/0/image_1759.png",
+  "/user/saveDir/awc/3/P/0/image_1760.png",
+  "/user/saveDir/awc/3/P/0/image_1762.png",
+  "/user/saveDir/awc/3/P/0/image_1767.png",
+  "/user/saveDir/awc/3/P/0/image_1770.png",
+  "/user/saveDir/awc/3/P/0/text_1713.png",
+  "/user/saveDir/awc/30/M/0/image_3858.jpg",
+  "/user/saveDir/awc/30/M/0/image_3859.png",
+  "/user/saveDir/awc/30/M/0/image_3871.png",
+  "/user/saveDir/awc/30/M/0/image_3873.png",
+  "/user/saveDir/awc/30/M/0/image_3875.png",
+  "/user/saveDir/awc/30/M/0/image_3878.png",
+  "/user/saveDir/awc/30/M/0/image_3881.png",
+  "/user/saveDir/awc/30/M/0/image_3883.png",
+  "/user/saveDir/awc/30/M/0/image_3889.png",
+  "/user/saveDir/awc/30/P/0/image_3745.jpg",
+  "/user/saveDir/awc/30/P/0/image_3747.png",
+  "/user/saveDir/awc/30/P/0/image_3764.png",
+  "/user/saveDir/awc/30/P/0/image_3775.png",
+  "/user/saveDir/awc/30/P/0/image_3779.png",
+  "/user/saveDir/awc/30/P/0/image_3780.png",
+  "/user/saveDir/awc/30/P/0/image_3788.png",
+  "/user/saveDir/awc/30/P/0/image_3793.png",
+  "/user/saveDir/awc/30/P/0/image_3797.png",
+  "/user/saveDir/awc/5/M/0/BG_B.jpg",
+  "/user/saveDir/awc/5/M/0/BG_M.jpg",
+  "/user/saveDir/awc/5/M/0/BG_T.jpg",
+  "/user/saveDir/awc/5/M/0/image_6970.png",
+  "/user/saveDir/awc/5/M/0/image_6973.png",
+  "/user/saveDir/awc/5/M/0/image_6974.jpg",
+  "/user/saveDir/awc/5/P/0/BG_B.jpg",
+  "/user/saveDir/awc/5/P/0/BG_M.jpg",
+  "/user/saveDir/awc/5/P/0/BG_T.jpg",
+  "/user/saveDir/awc/5/P/0/image_6978.png",
+  "/user/saveDir/awc/5/P/0/image_6981.png",
+  "/user/saveDir/awc/5/P/0/image_6982.png",
   "/user/saveDir/awd/M/0/boxBG_39026.png",
   "/user/saveDir/awd/M/0/boxBG_39029.png",
   "/user/saveDir/awd/M/0/boxBG_39064.png",
@@ -5099,10 +5435,12 @@
   "/user/saveDir/awd/P/0/boxBG_38409.png",
   "/user/saveDir/awd/P/0/boxBG_38411.png",
   "/user/saveDir/awd/P/0/boxBG_38415.png",
+  "/user/saveDir/awd/P/0/boxBG_38417.png",
   "/user/saveDir/awd/P/0/boxBG_38419.png",
   "/user/saveDir/awd/P/0/boxBG_38423.jpeg",
   "/user/saveDir/awd/P/0/boxBG_38435.jpg",
   "/user/saveDir/awd/P/0/boxBG_38476.png",
+  "/user/saveDir/awd/P/0/boxBG_38486.png",
   "/user/saveDir/awd/P/0/image_38410.jpg",
   "/user/saveDir/awd/P/0/image_38431.png",
   "/user/saveDir/awd/P/0/image_38432.png",
@@ -5115,7 +5453,11 @@
   "/user/saveDir/awd/P/0/image_38479.png",
   "/user/saveDir/awd/P/0/image_38480.png",
   "/user/saveDir/awd/P/0/image_38489.png",
+  "/user/saveDir/awd/P/0/image_38490.png",
   "/user/saveDir/awd/P/0/slideImage_38414_543253.508738065_0.jpg",
+  "/user/saveDir/awd/P/0/slideImage_38416_415592.2630037743_0.jpg",
+  "/user/saveDir/awd/P/0/slideImage_38416_545451.3982362656_0.jpg",
+  "/user/saveDir/awd/P/0/slideImage_38416_869671.8758925144_1.jpg",
   "/user/saveDir/awd/P/0/slideImage_38495_133307.8802479295_0.png",
   "/user/saveDir/awd/P/0/slideImage_38495_281560.55114000745_0.png",
   "/user/saveDir/awd/P/0/slideImage_38495_553636.0325794684_0.png",
@@ -5152,219 +5494,5 @@
   "/user/saveDir/board/www52/1377_1716065614_1_thum.jpg",
   "/user/saveDir/board/www52/1380_1717261306_7_thum.jpg",
   "/user/saveDir/board/www52/1381_1717270332_6_thum.jpg"
- ],
- "menu": [
-  {
-   "name": "English",
-   "href": "http://www.cskbc.org/main/sub.html?mstrCode=1",
-   "target": "_self",
-   "children": [
-    {
-     "name": "Our Vision",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=1",
-     "target": "_self"
-    },
-    {
-     "name": "Time/Location",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=2",
-     "target": "_self"
-    },
-    {
-     "name": "What We Believe",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=3",
-     "target": "_self"
-    },
-    {
-     "name": "Staffs",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=4",
-     "target": "_self"
-    }
-   ]
-  },
-  {
-   "name": "교회소개",
-   "href": "http://www.cskbc.org/main/sub.html?mstrCode=2",
-   "target": "_self",
-   "children": [
-    {
-     "name": "환영합니다.",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=5",
-     "target": "_self"
-    },
-    {
-     "name": "교회연혁",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=74",
-     "target": "_self"
-    },
-    {
-     "name": "섬기는 분들 (Staffs)",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=10",
-     "target": "_self"
-    },
-    {
-     "name": "예배시간 안내",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=17",
-     "target": "_self"
-    },
-    {
-     "name": "교회 시설",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=16",
-     "target": "_self"
-    },
-    {
-     "name": "찾아 오는 길",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=18",
-     "target": "_self"
-    }
-   ]
-  },
-  {
-   "name": "예배와 말씀",
-   "href": "http://www.cskbc.org/main/sub.html?mstrCode=4",
-   "target": "_self",
-   "children": [
-    {
-     "name": "주일예배",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=26",
-     "target": "_self"
-    },
-    {
-     "name": "새벽예배",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=53",
-     "target": "_self"
-    },
-    {
-     "name": "수요생수예배",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=55",
-     "target": "_self"
-    },
-    {
-     "name": "시온성가대",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=56",
-     "target": "_self"
-    },
-    {
-     "name": "헵시바 찬양단",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=57",
-     "target": "_self"
-    },
-    {
-     "name": "특별예배",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=58",
-     "target": "_self"
-    }
-   ]
-  },
-  {
-   "name": "공동체와 양육",
-   "href": "http://www.cskbc.org/main/sub.html?mstrCode=11",
-   "target": "_self",
-   "children": [
-    {
-     "name": "새가족 양육",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=59",
-     "target": "_self"
-    },
-    {
-     "name": "바이블 프로젝트",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=60",
-     "target": "_self"
-    },
-    {
-     "name": "선교훈련",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=61",
-     "target": "_self"
-    },
-    {
-     "name": "부부세미나",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=62",
-     "target": "_self"
-    },
-    {
-     "name": "자녀 양육 세미나",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=63",
-     "target": "_self"
-    },
-    {
-     "name": "주일학교",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=52",
-     "target": "_self"
-    },
-    {
-     "name": "중고등부/Youth",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=65",
-     "target": "_self"
-    },
-    {
-     "name": "청년/Young Adult",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=66",
-     "target": "_self"
-    },
-    {
-     "name": "목장모임",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=67",
-     "target": "_self"
-    }
-   ]
-  },
-  {
-   "name": "선교사역",
-   "href": "http://www.cskbc.org/main/sub.html?mstrCode=5",
-   "target": "_self",
-   "children": [
-    {
-     "name": "선교 현황",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=30",
-     "target": "_self"
-    },
-    {
-     "name": "선교 편지",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=31",
-     "target": "_self"
-    },
-    {
-     "name": "교회 개척 지원",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=32",
-     "target": "_self"
-    },
-    {
-     "name": "단기 선교",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=33",
-     "target": "_self"
-    }
-   ]
-  },
-  {
-   "name": "우리들의 이야기",
-   "href": "http://www.cskbc.org/main/sub.html?mstrCode=6",
-   "target": "_self",
-   "children": [
-    {
-     "name": "교회소식",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=34",
-     "target": "_self"
-    },
-    {
-     "name": "행사안내",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=46",
-     "target": "_self"
-    },
-    {
-     "name": "행사앨범",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=36",
-     "target": "_self"
-    },
-    {
-     "name": "행사동영상",
-     "href": "http://www.cskbc.org/main/sub.html?pageCode=39",
-     "target": "_self"
-    }
-   ]
-  },
-  {
-   "name": "온라인 Live 예배",
-   "href": "https://www.youtube.com/channel/UCF9abQGrMiZly2eM6gmmCmQ",
-   "target": "_blank"
-  }
  ]
 }

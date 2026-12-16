@@ -1,0 +1,2969 @@
+{
+ "P": {
+  "width": 1200,
+  "header": [
+   {
+    "minHeight": 532,
+    "items": [
+     {
+      "x": 298,
+      "y": -475,
+      "z": 10,
+      "w": 1846,
+      "h": 1001,
+      "type": "group",
+      "children": [
+       {
+        "x": 287,
+        "y": 0,
+        "z": 8,
+        "w": 1220,
+        "h": 1000,
+        "type": "slide",
+        "item": "38416",
+        "images": [
+         "/sites/cskbc/user/saveDir/awd/P/0/slideImage_38416_869671.8758925144_1.jpg",
+         "/sites/cskbc/user/saveDir/awd/P/0/slideImage_38416_545451.3982362656_0.jpg",
+         "/sites/cskbc/user/saveDir/awd/P/0/slideImage_38416_415592.2630037743_0.jpg"
+        ],
+        "transition": 1,
+        "interval": 5000,
+        "speed": 1000,
+        "arrows": false
+       },
+       {
+        "x": 0,
+        "y": 35,
+        "z": 9,
+        "w": 1846,
+        "h": 966,
+        "box": {
+         "bgImage": "/sites/cskbc/user/saveDir/awd/P/0/boxBG_38417.png",
+         "bgSize": "auto",
+         "bgPos": "center top",
+         "bgRepeat": "no-repeat"
+        },
+        "type": "box"
+       }
+      ]
+     },
+     {
+      "x": -117,
+      "y": 0,
+      "z": 77,
+      "w": 1441,
+      "h": 658,
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 78,
+        "w": 1441,
+        "h": 535,
+        "box": {
+         "bgImage": "/sites/cskbc/user/saveDir/awd/P/0/boxBG_38486.png",
+         "bgSize": "cover",
+         "bgPos": "center top",
+         "bgRepeat": "no-repeat"
+        },
+        "type": "box"
+       },
+       {
+        "x": 576,
+        "y": 312,
+        "z": 79,
+        "anim": "38487",
+        "w": 285,
+        "h": 36,
+        "type": "homeLink",
+        "align": "center",
+        "height": 50.0,
+        "fontSize": 12.0,
+        "color": "#ffffff",
+        "marginLeft": 1.0,
+        "links": [
+         {
+          "href": "#sitemap",
+          "icon": "/sites/cskbc/core/awd/homeLink/019/images/sitemap.png",
+          "label": "메뉴"
+         }
+        ]
+       },
+       {
+        "x": 140,
+        "y": 48,
+        "z": 80,
+        "anim": "38488",
+        "w": null,
+        "h": null,
+        "type": "menu"
+       },
+       {
+        "x": 419,
+        "y": 239,
+        "z": 82,
+        "w": 595,
+        "h": 419,
+        "type": "image",
+        "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38490.png",
+        "href": "/",
+        "target": "_self"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "minHeight": 246,
+    "items": [
+     {
+      "x": 52,
+      "y": -1,
+      "z": 74,
+      "anim": "38482",
+      "w": 880,
+      "h": 247,
+      "type": "group",
+      "children": [
+       {
+        "x": 4,
+        "y": 178,
+        "z": 75,
+        "w": 813,
+        "h": 69,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 14.0,
+         "weight": "300",
+         "ls": -0.5,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "Let us acknowledge the LORD; let us press on to acknowledge him.",
+         {
+          "br": 1
+         },
+         "As surely as the sun rises, he will appear; he will come to us like the winter rains, ",
+         {
+          "br": 1
+         },
+         "like the spring rains that water the earth (Hosea 6:3)"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 0,
+        "y": 0,
+        "z": 76,
+        "w": 880,
+        "h": 168,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 36.0,
+         "weight": "300",
+         "ls": -1.5,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "그러므로 우리가 여호와를 알자 힘써 여호와를 알자",
+         {
+          "br": 1
+         },
+         "그의 나타나심은 새벽 빛 같이 어김없나니 비와 같이,",
+         {
+          "br": 1
+         },
+         "땅을 적시는 늦은 비와 같이 우리에게 임하시리라 하니라 (호 6:3)"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "footer": [
+   {
+    "minHeight": 728,
+    "items": [
+     {
+      "x": 75,
+      "y": 35,
+      "z": 54,
+      "anim": "38462",
+      "w": 294,
+      "h": 352,
+      "hover": "scale",
+      "href": "/page/10",
+      "target": "_self",
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 47,
+        "w": 294,
+        "h": 352,
+        "box": {
+         "bg": "#FFFFFF",
+         "shadow": "0px 0px 9px #757575"
+        },
+        "type": "box"
+       },
+       {
+        "x": 27,
+        "y": 46,
+        "z": 49,
+        "w": 201,
+        "h": 49,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 22.0,
+         "weight": "500",
+         "ls": 0.0,
+         "lh": "1.6",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "섬기는분들"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 27,
+        "y": 87,
+        "z": 50,
+        "w": 249,
+        "h": 152,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 15.0,
+         "weight": "400",
+         "ls": -0.5,
+         "lh": "1.9",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "- 교역자",
+         {
+          "br": 1
+         },
+         "- 안수집사",
+         {
+          "br": 1
+         },
+         "- 청지기",
+         {
+          "br": 1
+         },
+         "- 성가대",
+         {
+          "br": 1
+         },
+         "- 목자&부목자"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 70,
+        "y": 255,
+        "z": 53,
+        "w": 162,
+        "h": 55,
+        "box": {
+         "bg": "#3560A2",
+         "radius": [
+          70,
+          70,
+          70,
+          70
+         ]
+        },
+        "type": "box"
+       },
+       {
+        "x": 71,
+        "y": 268,
+        "z": 55,
+        "w": 161,
+        "h": 38,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 18.0,
+         "weight": "500",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#FFFFFF",
+         "align": "center"
+        },
+        "runs": [
+         "섬기는분들 바로가기"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     },
+     {
+      "x": 393,
+      "y": 35,
+      "z": 58,
+      "anim": "38466",
+      "w": 328,
+      "h": 352,
+      "hover": "scale",
+      "href": "/page/16",
+      "target": "_self",
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 48,
+        "w": 328,
+        "h": 352,
+        "box": {
+         "bg": "#FFFFFF",
+         "shadow": "0px 0px 9px #757575"
+        },
+        "type": "box"
+       },
+       {
+        "x": 28,
+        "y": 46,
+        "z": 51,
+        "w": 201,
+        "h": 49,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 22.0,
+         "weight": "500",
+         "ls": 0.0,
+         "lh": "1.6",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "교회시설"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 30,
+        "y": 90,
+        "z": 52,
+        "w": 291,
+        "h": 171,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 14.0,
+         "weight": "400",
+         "ls": -0.5,
+         "lh": "1.7",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "- 교회본당",
+         {
+          "br": 1
+         },
+         "- 친교실",
+         {
+          "br": 1
+         },
+         "- 소예배실",
+         {
+          "br": 1
+         },
+         "- 유아실",
+         {
+          "br": 1
+         },
+         "- Classroom A,B",
+         {
+          "br": 1
+         },
+         "- Kitchen"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 86,
+        "y": 255,
+        "z": 56,
+        "w": 162,
+        "h": 55,
+        "box": {
+         "bg": "#FFA801",
+         "radius": [
+          70,
+          70,
+          70,
+          70
+         ]
+        },
+        "type": "box"
+       },
+       {
+        "x": 87,
+        "y": 268,
+        "z": 57,
+        "w": 161,
+        "h": 38,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 18.0,
+         "weight": "500",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#FFFFFF",
+         "align": "center"
+        },
+        "runs": [
+         "교회시설 바로가기"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     },
+     {
+      "x": 776,
+      "y": 36,
+      "z": 67,
+      "anim": "38475",
+      "w": 384,
+      "h": 340,
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 59,
+        "w": 339,
+        "h": 85,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 52.0,
+         "weight": "500",
+         "ls": 0.0,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "Contact US"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 6,
+        "y": 87,
+        "z": 60,
+        "w": 378,
+        "h": 69,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 16.0,
+         "weight": "400",
+         "ls": -0.5,
+         "lh": "1.7",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "3740 Airport Rd. Colorado Springs, CO 80910"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 6,
+        "y": 137,
+        "z": 61,
+        "w": 378,
+        "h": 67,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 16.0,
+         "weight": "400",
+         "ls": 0.0,
+         "lh": "1.7",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "TEL : 415)940-1156　",
+         {
+          "br": 1
+         },
+         "E-MAIL : cskbc1984@gmail.com"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 6,
+        "y": 219,
+        "z": 62,
+        "w": 338,
+        "h": 53,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 14.0,
+         "weight": "400",
+         "ls": 0.5,
+         "lh": "1.5",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "copyright ⓒ 콜로라도스프링스한인침례교회",
+         {
+          "br": 1
+         },
+         "All rights reserved. Provided By ",
+         {
+          "a": "교회사랑넷",
+          "href": "http://church-love.net"
+         }
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 5,
+        "y": 198,
+        "z": 63,
+        "w": 310,
+        "h": 1,
+        "box": {
+         "bg": "#CFCFCF"
+        },
+        "type": "box"
+       },
+       {
+        "x": 5,
+        "y": 301,
+        "z": 64,
+        "w": 142,
+        "h": 39,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 17.0,
+         "weight": "300",
+         "ls": -0.5,
+         "lh": "1.5",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "개인정보처리방침"
+        ],
+        "href": "#privacy",
+        "target": "_self"
+       },
+       {
+        "x": 125,
+        "y": 291,
+        "z": 65,
+        "w": 37,
+        "h": 46,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 34.0,
+         "weight": "300",
+         "ls": 0.5,
+         "lh": "1.5",
+         "color": "#FFA801",
+         "align": "left"
+        },
+        "runs": [
+         "/"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 155,
+        "y": 301,
+        "z": 66,
+        "w": 154,
+        "h": 39,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 17.0,
+         "weight": "300",
+         "ls": -0.5,
+         "lh": "1.5",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "이메일무단수집거부"
+        ],
+        "href": "#email-refusal",
+        "target": "_self"
+       }
+      ]
+     },
+     {
+      "x": 878,
+      "y": 745,
+      "z": 73,
+      "w": 117,
+      "h": 20,
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 69,
+        "anim": "38477",
+        "w": 20,
+        "h": 20,
+        "type": "image",
+        "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38477.png",
+        "href": "https://twitter.com",
+        "target": "_blank"
+       },
+       {
+        "x": 32,
+        "y": 0,
+        "z": 70,
+        "anim": "38478",
+        "w": 20,
+        "h": 20,
+        "type": "image",
+        "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38478.png",
+        "href": "https://facebook.com",
+        "target": "_blank"
+       },
+       {
+        "x": 63,
+        "y": 0,
+        "z": 71,
+        "anim": "38479",
+        "w": 20,
+        "h": 20,
+        "type": "image",
+        "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38479.png",
+        "href": "https://instagram.com",
+        "target": "_blank"
+       },
+       {
+        "x": 97,
+        "y": 0,
+        "z": 72,
+        "anim": "38480",
+        "w": 20,
+        "h": 20,
+        "type": "image",
+        "src": "/sites/cskbc/user/saveDir/awd/P/0/image_38480.png",
+        "href": "https://youtube.com",
+        "target": "_blank"
+       }
+      ]
+     },
+     {
+      "x": -1326,
+      "y": -631,
+      "z": 1,
+      "w": 1846,
+      "h": 1360,
+      "box": {
+       "bgImage": "/sites/cskbc/user/saveDir/awd/P/0/boxBG_38409.png",
+       "bgSize": "auto",
+       "bgPos": "center bottom",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     },
+     {
+      "x": 520,
+      "y": 489,
+      "z": 68,
+      "w": 683,
+      "h": 240,
+      "box": {
+       "bgImage": "/sites/cskbc/user/saveDir/awd/P/0/boxBG_38476.png",
+       "bgSize": "auto",
+       "bgPos": "center bottom",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     }
+    ]
+   }
+  ],
+  "anims": {
+   "38422": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38423": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38429": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38431": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38432": {
+    "dur": 1.0,
+    "delay": 0.2,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38433": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38434": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateX(60px)",
+    "opacity": 0.15
+   },
+   "38435": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(60px)",
+    "opacity": 0.15
+   },
+   "38437": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38443": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38445": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38447": {
+    "dur": 0.6,
+    "delay": 0.1,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38448": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38450": {
+    "dur": 0.6,
+    "delay": 0.2,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38451": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38453": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38454": {
+    "dur": 0.6,
+    "delay": 0.3,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38462": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38466": {
+    "dur": 0.6,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38475": {
+    "dur": 0.6,
+    "delay": 0.4,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38477": {
+    "dur": 0.4,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38478": {
+    "dur": 0.4,
+    "delay": 0.1,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38479": {
+    "dur": 0.4,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38480": {
+    "dur": 0.4,
+    "delay": 0.3,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38482": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38487": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38488": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38491": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38492": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38494": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38930": {
+    "dur": 0.4,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38931": {
+    "dur": 0.4,
+    "delay": 0.1,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38932": {
+    "dur": 0.4,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38933": {
+    "dur": 0.4,
+    "delay": 0.3,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38947": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38949": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39027": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39029": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39030": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39037": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39038": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39039": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39042": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39044": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39046": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39049": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39050": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39053": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39054": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39057": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39060": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39063": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39064": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39065": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39066": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39067": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39068": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39069": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39070": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39071": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39072": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39074": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39082": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39084": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   }
+  }
+ },
+ "T": {
+  "width": 800,
+  "header": [
+   {
+    "minHeight": 100,
+    "items": [
+     {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "w": 800,
+      "h": 100,
+      "box": {
+       "bg": "#3560A2",
+       "bgImage": "/sites/cskbc/user/saveDir/awd/T/0/boxBG_38883.png",
+       "bgSize": "cover",
+       "bgPos": "center top",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     },
+     {
+      "x": 597,
+      "y": 31,
+      "z": 5,
+      "w": 183,
+      "h": 36,
+      "type": "homeLink",
+      "align": "right",
+      "height": 50.0,
+      "fontSize": 12.0,
+      "color": "#ffffff",
+      "marginLeft": 1.0,
+      "links": [
+       {
+        "href": "#sitemap",
+        "icon": "/sites/cskbc/core/awd/homeLink/019/images/sitemap.png",
+        "label": "메뉴"
+       }
+      ]
+     },
+     {
+      "x": -114,
+      "y": -72,
+      "z": 64,
+      "w": 372,
+      "h": 263,
+      "type": "image",
+      "src": "/sites/cskbc/user/saveDir/awd/T/0/image_38944.png",
+      "href": null,
+      "target": null
+     }
+    ]
+   },
+   {
+    "minHeight": 236,
+    "items": [
+     {
+      "x": 6,
+      "y": -6,
+      "z": 61,
+      "w": 806,
+      "h": 234,
+      "type": "group",
+      "children": [
+       {
+        "x": 1,
+        "y": 157,
+        "z": 62,
+        "w": 736,
+        "h": 77,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 17.0,
+         "weight": "300",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "Let us acknowledge the LORD; let us press on to acknowledge him.",
+         {
+          "br": 1
+         },
+         "As surely as the sun rises, he will appear; he will come to us like the winter rains,",
+         {
+          "br": 1
+         },
+         "like the spring rains that water the earth (Hosea 6:3)"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 0,
+        "y": 0,
+        "z": 63,
+        "w": 806,
+        "h": 160,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 34.0,
+         "weight": "300",
+         "ls": -3.0,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "그러므로 우리가 여호와를 알자 힘써 여호와를 알자",
+         {
+          "br": 1
+         },
+         "그의 나타나심은 새벽 빛 같이 어김없나니 비와 같이,",
+         {
+          "br": 1
+         },
+         "땅을 적시는 늦은 비와 같이 우리에게 임하시리라 하니라 (호 6:3)"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "footer": [
+   {
+    "minHeight": 899,
+    "items": [
+     {
+      "x": 88,
+      "y": 93,
+      "z": 27,
+      "w": 294,
+      "h": 352,
+      "href": "/page/10",
+      "target": "_self",
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 28,
+        "w": 294,
+        "h": 352,
+        "box": {
+         "bg": "#FFFFFF",
+         "shadow": "0px 0px 9px #757575"
+        },
+        "type": "box"
+       },
+       {
+        "x": 27,
+        "y": 46,
+        "z": 29,
+        "w": 201,
+        "h": 49,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 22.0,
+         "weight": "500",
+         "ls": 0.0,
+         "lh": "1.6",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "섬기는분들"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 27,
+        "y": 102,
+        "z": 30,
+        "w": 249,
+        "h": 137,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 14.0,
+         "weight": "400",
+         "ls": -0.5,
+         "lh": "1.9",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "- 교역자",
+         {
+          "br": 1
+         },
+         "- 안수집사",
+         {
+          "br": 1
+         },
+         "- 청지기",
+         {
+          "br": 1
+         },
+         "- 성가대",
+         {
+          "br": 1
+         },
+         "- 목자&부목자"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 70,
+        "y": 255,
+        "z": 31,
+        "w": 162,
+        "h": 55,
+        "box": {
+         "bg": "#3560A2",
+         "radius": [
+          70,
+          70,
+          70,
+          70
+         ]
+        },
+        "type": "box"
+       },
+       {
+        "x": 71,
+        "y": 268,
+        "z": 32,
+        "w": 161,
+        "h": 38,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 18.0,
+         "weight": "500",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#FFFFFF",
+         "align": "center"
+        },
+        "runs": [
+         "섬기는분들 바로가기"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     },
+     {
+      "x": 391,
+      "y": 93,
+      "z": 33,
+      "w": 328,
+      "h": 352,
+      "href": "/page/16",
+      "target": "_self",
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 34,
+        "w": 328,
+        "h": 352,
+        "box": {
+         "bg": "#FFFFFF",
+         "shadow": "0px 0px 9px #757575"
+        },
+        "type": "box"
+       },
+       {
+        "x": 28,
+        "y": 46,
+        "z": 35,
+        "w": 201,
+        "h": 49,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 22.0,
+         "weight": "500",
+         "ls": 0.0,
+         "lh": "1.6",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "교회시설"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 30,
+        "y": 102,
+        "z": 36,
+        "w": 291,
+        "h": 171,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 14.0,
+         "weight": "400",
+         "ls": -0.5,
+         "lh": "1.7",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "- 교회본당",
+         {
+          "br": 1
+         },
+         "- 친교실",
+         {
+          "br": 1
+         },
+         "- 소예배실",
+         {
+          "br": 1
+         },
+         "- 유아실",
+         {
+          "br": 1
+         },
+         "- Classroom A,B",
+         {
+          "br": 1
+         },
+         "- Kitchen"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 86,
+        "y": 255,
+        "z": 37,
+        "w": 162,
+        "h": 55,
+        "box": {
+         "bg": "#FFA801",
+         "radius": [
+          70,
+          70,
+          70,
+          70
+         ]
+        },
+        "type": "box"
+       },
+       {
+        "x": 87,
+        "y": 268,
+        "z": 38,
+        "w": 161,
+        "h": 38,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 18.0,
+         "weight": "500",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#FFFFFF",
+         "align": "center"
+        },
+        "runs": [
+         "교회시설 바로가기"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     },
+     {
+      "x": 87,
+      "y": 489,
+      "z": 39,
+      "w": 630,
+      "h": 269,
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 40,
+        "w": 339,
+        "h": 85,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 52.0,
+         "weight": "500",
+         "ls": 0.0,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "Contact US"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 6,
+        "y": 87,
+        "z": 41,
+        "w": 600,
+        "h": 44,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 16.0,
+         "weight": "400",
+         "ls": -0.5,
+         "lh": "1.7",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "3740 Airport Rd. Colorado Springs, CO 80910"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 6,
+        "y": 114,
+        "z": 42,
+        "w": 624,
+        "h": 48,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 16.0,
+         "weight": "400",
+         "ls": 0.0,
+         "lh": "1.7",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "TEL :719)573-2598　E-MAIL : cskbc1984@gmail.com"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 6,
+        "y": 179,
+        "z": 43,
+        "w": 624,
+        "h": 30,
+        "type": "text",
+        "style": {
+         "font": "SpoqaHanSans",
+         "size": 14.0,
+         "weight": "400",
+         "ls": 0.5,
+         "lh": "1.5",
+         "color": "#000000",
+         "align": "left"
+        },
+        "runs": [
+         "copyright ⓒ 콜로라도스프링스한인침례교회 All rights reserved. Provided By ",
+         {
+          "a": "교회사랑넷",
+          "href": "http://church-love.net"
+         },
+         {
+          "br": 1
+         }
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 5,
+        "y": 157,
+        "z": 44,
+        "w": 624,
+        "h": 1,
+        "box": {
+         "bg": "#CFCFCF"
+        },
+        "type": "box"
+       },
+       {
+        "x": 5,
+        "y": 230,
+        "z": 45,
+        "w": 142,
+        "h": 39,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 17.0,
+         "weight": "300",
+         "ls": -0.5,
+         "lh": "1.5",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "개인정보처리방침"
+        ],
+        "href": "#privacy",
+        "target": "_self"
+       },
+       {
+        "x": 125,
+        "y": 219,
+        "z": 46,
+        "w": 37,
+        "h": 46,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 34.0,
+         "weight": "300",
+         "ls": 0.5,
+         "lh": "1.5",
+         "color": "#FFA801",
+         "align": "left"
+        },
+        "runs": [
+         "/"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 148,
+        "y": 230,
+        "z": 47,
+        "w": 154,
+        "h": 39,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 17.0,
+         "weight": "300",
+         "ls": -0.5,
+         "lh": "1.5",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "이메일무단수집거부"
+        ],
+        "href": "#email-refusal",
+        "target": "_self"
+       }
+      ]
+     },
+     {
+      "x": -752,
+      "y": -1,
+      "z": 4,
+      "w": 1341,
+      "h": 958,
+      "box": {
+       "bgImage": "/sites/cskbc/user/saveDir/awd/T/0/boxBG_38884.png",
+       "bgSize": "cover",
+       "bgPos": "center bottom",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     },
+     {
+      "x": 289,
+      "y": 722,
+      "z": 48,
+      "w": 513,
+      "h": 179,
+      "box": {
+       "bgImage": "/sites/cskbc/user/saveDir/awd/T/0/boxBG_38928.png",
+       "bgSize": "cover",
+       "bgPos": "center bottom",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     }
+    ]
+   }
+  ],
+  "anims": {
+   "38422": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38423": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38429": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38431": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38432": {
+    "dur": 1.0,
+    "delay": 0.2,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38433": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38434": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateX(60px)",
+    "opacity": 0.15
+   },
+   "38435": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(60px)",
+    "opacity": 0.15
+   },
+   "38437": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38443": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38445": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38447": {
+    "dur": 0.6,
+    "delay": 0.1,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38448": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38450": {
+    "dur": 0.6,
+    "delay": 0.2,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38451": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38453": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38454": {
+    "dur": 0.6,
+    "delay": 0.3,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38462": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38466": {
+    "dur": 0.6,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38475": {
+    "dur": 0.6,
+    "delay": 0.4,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38477": {
+    "dur": 0.4,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38478": {
+    "dur": 0.4,
+    "delay": 0.1,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38479": {
+    "dur": 0.4,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38480": {
+    "dur": 0.4,
+    "delay": 0.3,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38482": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38487": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38488": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38491": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38492": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38494": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38930": {
+    "dur": 0.4,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38931": {
+    "dur": 0.4,
+    "delay": 0.1,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38932": {
+    "dur": 0.4,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38933": {
+    "dur": 0.4,
+    "delay": 0.3,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38947": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38949": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39027": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39029": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39030": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39037": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39038": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39039": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39042": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39044": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39046": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39049": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39050": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39053": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39054": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39057": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39060": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39063": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39064": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39065": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39066": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39067": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39068": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39069": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39070": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39071": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39072": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39074": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39082": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39084": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   }
+  }
+ },
+ "M": {
+  "width": 400,
+  "header": [
+   {
+    "minHeight": 99,
+    "items": [
+     {
+      "x": 0,
+      "y": 0,
+      "z": 53,
+      "w": 400,
+      "h": 100,
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "w": 400,
+        "h": 100,
+        "box": {
+         "bg": "#3560A2",
+         "bgImage": "/sites/cskbc/user/saveDir/awd/M/0/boxBG_39026.png",
+         "bgSize": "cover",
+         "bgPos": "center top",
+         "bgRepeat": "no-repeat"
+        },
+        "type": "box"
+       },
+       {
+        "x": 227,
+        "y": 32,
+        "z": 48,
+        "w": 158,
+        "h": 36,
+        "type": "homeLink",
+        "align": "right",
+        "height": 50.0,
+        "fontSize": 12.0,
+        "color": "#ffffff",
+        "marginLeft": 1.0,
+        "links": [
+         {
+          "href": "#sitemap",
+          "icon": "/sites/cskbc/core/awd/homeLink/019/images/sitemap.png",
+          "label": "메뉴"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "x": -133,
+      "y": -74,
+      "z": 54,
+      "w": 376,
+      "h": 265,
+      "type": "image",
+      "src": "/sites/cskbc/user/saveDir/awd/M/0/image_39079.png",
+      "href": "/",
+      "target": "_self"
+     }
+    ],
+    "bg": "#ffffff"
+   },
+   {
+    "minHeight": 253,
+    "items": [
+     {
+      "x": 20,
+      "y": 28,
+      "z": 50,
+      "w": 362,
+      "h": 205,
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 119,
+        "z": 51,
+        "w": 360,
+        "h": 86,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 14.0,
+         "weight": "300",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "Let us acknowledge the LORD; let us press on to acknowledge him.",
+         {
+          "br": 1
+         },
+         "As surely as the sun rises, he will appear; he will come to us like the winter rains,",
+         {
+          "br": 1
+         },
+         "like the spring rains that water the earth (Hosea 6:3)"
+        ],
+        "href": null,
+        "target": null
+       },
+       {
+        "x": 0,
+        "y": 0,
+        "z": 52,
+        "w": 362,
+        "h": 127,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 20.0,
+         "weight": "300",
+         "ls": -3.0,
+         "lh": "1.6",
+         "color": "#3560A2",
+         "align": "left"
+        },
+        "runs": [
+         "그러므로 우리가 여호와를 알자 힘써 여호와를 알자",
+         {
+          "br": 1
+         },
+         "그의 나타나심은 새벽 빛 같이 어김없나니 비와 같이,",
+         {
+          "br": 1
+         },
+         "땅을 적시는 늦은 비와 같이 우리에게 임하시리라 하니라 (호 6:3)"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "footer": [
+   {
+    "minHeight": 735,
+    "items": [
+     {
+      "x": 30,
+      "y": 25,
+      "z": 35,
+      "anim": "39060",
+      "w": 162,
+      "h": 55,
+      "href": "/page/10",
+      "target": "_self",
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 33,
+        "w": 162,
+        "h": 55,
+        "box": {
+         "bg": "#3560A2",
+         "radius": [
+          70,
+          70,
+          70,
+          70
+         ]
+        },
+        "type": "box"
+       },
+       {
+        "x": 0,
+        "y": 13,
+        "z": 34,
+        "w": 161,
+        "h": 38,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 18.0,
+         "weight": "500",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#FFFFFF",
+         "align": "center"
+        },
+        "runs": [
+         "섬기는분들 바로가기"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     },
+     {
+      "x": 204,
+      "y": 25,
+      "z": 38,
+      "anim": "39063",
+      "w": 162,
+      "h": 55,
+      "href": "/page/16",
+      "target": "_self",
+      "type": "group",
+      "children": [
+       {
+        "x": 0,
+        "y": 0,
+        "z": 36,
+        "w": 162,
+        "h": 55,
+        "box": {
+         "bg": "#FFA801",
+         "radius": [
+          70,
+          70,
+          70,
+          70
+         ]
+        },
+        "type": "box"
+       },
+       {
+        "x": 1,
+        "y": 13,
+        "z": 37,
+        "w": 161,
+        "h": 38,
+        "type": "text",
+        "style": {
+         "font": "GyeonggiTitleM",
+         "size": 18.0,
+         "weight": "500",
+         "ls": -1.0,
+         "lh": "1.6",
+         "color": "#FFFFFF",
+         "align": "center"
+        },
+        "runs": [
+         "교회시설 바로가기"
+        ],
+        "href": null,
+        "target": null
+       }
+      ]
+     },
+     {
+      "x": -618,
+      "y": 79,
+      "z": 4,
+      "anim": "39029",
+      "w": 940,
+      "h": 683,
+      "box": {
+       "bgImage": "/sites/cskbc/user/saveDir/awd/M/0/boxBG_39029.png",
+       "bgSize": "cover",
+       "bgPos": "center bottom",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     },
+     {
+      "x": 39,
+      "y": 610,
+      "z": 39,
+      "anim": "39064",
+      "w": 361,
+      "h": 125,
+      "box": {
+       "bgImage": "/sites/cskbc/user/saveDir/awd/M/0/boxBG_39064.png",
+       "bgSize": "cover",
+       "bgPos": "center bottom",
+       "bgRepeat": "no-repeat"
+      },
+      "type": "box"
+     },
+     {
+      "x": 43,
+      "y": 114,
+      "z": 40,
+      "anim": "39065",
+      "w": 309,
+      "h": 85,
+      "type": "text",
+      "style": {
+       "font": "GyeonggiTitleM",
+       "size": 52.0,
+       "weight": "500",
+       "ls": 0.0,
+       "lh": "1.6",
+       "color": "#3560A2",
+       "align": "left"
+      },
+      "runs": [
+       "Contact US"
+      ],
+      "href": null,
+      "target": null
+     },
+     {
+      "x": 49,
+      "y": 201,
+      "z": 41,
+      "anim": "39066",
+      "w": 305,
+      "h": 69,
+      "type": "text",
+      "style": {
+       "font": "SpoqaHanSans",
+       "size": 16.0,
+       "weight": "400",
+       "ls": -0.5,
+       "lh": "1.7",
+       "color": "#000000",
+       "align": "left"
+      },
+      "runs": [
+       "3740 Airport Rd. Colorado Springs, ",
+       {
+        "br": 1
+       },
+       "CO 80910"
+      ],
+      "href": null,
+      "target": null
+     },
+     {
+      "x": 49,
+      "y": 270,
+      "z": 42,
+      "anim": "39067",
+      "w": 294,
+      "h": 57,
+      "type": "text",
+      "style": {
+       "font": "SpoqaHanSans",
+       "size": 16.0,
+       "weight": "400",
+       "ls": 0.0,
+       "lh": "1.7",
+       "color": "#000000",
+       "align": "left"
+      },
+      "runs": [
+       "TEL : ",
+       {
+        "a": "415)940-1156",
+        "href": "tel:415-940-1156"
+       },
+       {
+        "br": 1
+       },
+       "E-MAIL : ",
+       {
+        "a": "cskbc1984@gmail.com",
+        "href": "mailto:cskbc1984@gmail.com"
+       }
+      ],
+      "href": null,
+      "target": null
+     },
+     {
+      "x": 49,
+      "y": 354,
+      "z": 43,
+      "anim": "39068",
+      "w": 338,
+      "h": 53,
+      "type": "text",
+      "style": {
+       "font": "SpoqaHanSans",
+       "size": 14.0,
+       "weight": "400",
+       "ls": 0.5,
+       "lh": "1.5",
+       "color": "#000000",
+       "align": "left"
+      },
+      "runs": [
+       "copyright ⓒ 콜로라도스프링스한인침례교회",
+       {
+        "br": 1
+       },
+       "All rights reserved. Provided By ",
+       {
+        "a": "교회사랑넷",
+        "href": "http://church-love.net"
+       },
+       {
+        "br": 1
+       }
+      ],
+      "href": null,
+      "target": null
+     },
+     {
+      "x": 48,
+      "y": 338,
+      "z": 44,
+      "anim": "39069",
+      "w": 310,
+      "h": 1,
+      "box": {
+       "bg": "#CFCFCF"
+      },
+      "type": "box"
+     },
+     {
+      "x": 48,
+      "y": 436,
+      "z": 45,
+      "anim": "39070",
+      "w": 142,
+      "h": 39,
+      "type": "text",
+      "style": {
+       "font": "GyeonggiTitleM",
+       "size": 17.0,
+       "weight": "300",
+       "ls": -0.5,
+       "lh": "1.5",
+       "color": "#3560A2",
+       "align": "left"
+      },
+      "runs": [
+       "개인정보처리방침"
+      ],
+      "href": "#privacy",
+      "target": "_self"
+     },
+     {
+      "x": 168,
+      "y": 426,
+      "z": 46,
+      "anim": "39071",
+      "w": 37,
+      "h": 46,
+      "type": "text",
+      "style": {
+       "font": "GyeonggiTitleM",
+       "size": 34.0,
+       "weight": "300",
+       "ls": 0.5,
+       "lh": "1.5",
+       "color": "#FFA801",
+       "align": "left"
+      },
+      "runs": [
+       "/"
+      ],
+      "href": null,
+      "target": null
+     },
+     {
+      "x": 198,
+      "y": 436,
+      "z": 47,
+      "anim": "39072",
+      "w": 154,
+      "h": 39,
+      "type": "text",
+      "style": {
+       "font": "GyeonggiTitleM",
+       "size": 17.0,
+       "weight": "300",
+       "ls": -0.5,
+       "lh": "1.5",
+       "color": "#3560A2",
+       "align": "left"
+      },
+      "runs": [
+       "이메일무단수집거부"
+      ],
+      "href": "#email-refusal",
+      "target": "_self"
+     }
+    ]
+   }
+  ],
+  "anims": {
+   "38422": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38423": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38429": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38431": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38432": {
+    "dur": 1.0,
+    "delay": 0.2,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38433": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38434": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateX(60px)",
+    "opacity": 0.15
+   },
+   "38435": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(60px)",
+    "opacity": 0.15
+   },
+   "38437": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateX(-60px)",
+    "opacity": 0.15
+   },
+   "38443": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38445": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38447": {
+    "dur": 0.6,
+    "delay": 0.1,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38448": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38450": {
+    "dur": 0.6,
+    "delay": 0.2,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38451": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38453": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38454": {
+    "dur": 0.6,
+    "delay": 0.3,
+    "from": "scale(1.1)",
+    "opacity": 1.0
+   },
+   "38462": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38466": {
+    "dur": 0.6,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38475": {
+    "dur": 0.6,
+    "delay": 0.4,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38477": {
+    "dur": 0.4,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38478": {
+    "dur": 0.4,
+    "delay": 0.1,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38479": {
+    "dur": 0.4,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38480": {
+    "dur": 0.4,
+    "delay": 0.3,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38482": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38487": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38488": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38491": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38492": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(-60px)",
+    "opacity": 0.15
+   },
+   "38494": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38930": {
+    "dur": 0.4,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38931": {
+    "dur": 0.4,
+    "delay": 0.1,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38932": {
+    "dur": 0.4,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38933": {
+    "dur": 0.4,
+    "delay": 0.3,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38947": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "38949": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39027": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39029": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39030": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39037": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39038": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39039": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39042": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39044": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39046": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39049": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39050": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39053": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39054": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39057": {
+    "dur": 0.3,
+    "delay": 0.2,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39060": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39063": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39064": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39065": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39066": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39067": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39068": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39069": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39070": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39071": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39072": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39074": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39082": {
+    "dur": 0.6,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   },
+   "39084": {
+    "dur": 1.0,
+    "delay": 0.0,
+    "from": "translateY(60px)",
+    "opacity": 0.15
+   }
+  }
+ }
+}

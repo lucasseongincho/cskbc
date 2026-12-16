@@ -1,0 +1,961 @@
+/*
+ * Inner pages (source: /main/sub.html). Desktop body: 1200px = left menu (365) + content (835).
+ * Tablet (800px) and mobile (400px) stages are zoomed to the screen width like the home page.
+ */
+
+/* ---- frame ---- */
+.cskbc-sub {
+  position: relative;
+  overflow-x: clip;
+}
+.cskbc-sub .sub-header {
+  position: relative;
+  z-index: 2;
+}
+/*
+ * Footer decorations reach up behind the body, as on the source, but are clipped at the
+ * bottom and sides: the clip box starts 1000px above the footer (that strip ignores the pointer).
+ */
+.cskbc-sub .sub-footer {
+  position: relative;
+  z-index: 0;
+  overflow: clip;
+  margin-top: -1000px;
+  padding-top: 1000px;
+  pointer-events: none;
+}
+.cskbc-sub .sub-footer-page {
+  overflow: visible;
+  pointer-events: auto;
+}
+.cskbc-sub .sub-body {
+  position: relative;
+  z-index: 1;
+  margin: 0 auto;
+  font-family: "Nanum Gothic", sans-serif;
+}
+
+@media (min-width: 1021px) {
+  .cskbc-sub .sub-body {
+    width: 1200px;
+  }
+  .cskbc-sub .sub-headmenu {
+    display: none;
+  }
+}
+@media (min-width: 481px) and (max-width: 1020px) {
+  .cskbc-sub .sub-body {
+    width: 800px;
+    margin: 0;
+    zoom: var(--cskbc-zoom-t, 1);
+    padding-bottom: 50px;
+  }
+}
+@media (max-width: 480px) {
+  .cskbc-sub .sub-body {
+    width: 400px;
+    margin: 0;
+    zoom: var(--cskbc-zoom-m, 1);
+    padding-bottom: 30px;
+  }
+}
+
+.sub-layout {
+  display: flex;
+  align-items: flex-start;
+}
+.sub-main {
+  width: 835px;
+  padding: 30px 35px 150px 0;
+}
+.sub-content {
+  width: 800px;
+  min-height: 400px;
+  padding-top: 20px;
+}
+@media (max-width: 1020px) {
+  .cskbc-sub .sub-left,
+  .cskbc-sub .sub-contitle {
+    display: none;
+  }
+  .sub-layout {
+    display: block;
+    padding: 0 15px;
+  }
+  .sub-main {
+    width: auto;
+    padding: 0;
+  }
+  .sub-content {
+    width: auto;
+    padding-top: 0;
+  }
+}
+
+/* ---- left menu (awd/leftMenu/024) ---- */
+.sub-left {
+  flex: none;
+  width: 365px;
+  padding: 30px 70px 0 35px;
+  font-family: "Nanum Gothic", sans-serif;
+}
+.cskbc .sub-left-top {
+  display: block;
+  height: 90px;
+  line-height: 90px;
+  background: #3560a2;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+}
+.sub-left-menu {
+  margin: 10px 0 0 !important;
+  list-style: none;
+}
+.sub-left-menu li {
+  margin-bottom: 3px;
+}
+.cskbc .sub-left-menu a {
+  display: block;
+  height: 40px;
+  line-height: 38px;
+  padding-left: 20px;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  color: #6d6d6d;
+  font-size: 15px;
+  transition: background-color 0.2s, color 0.2s;
+}
+.cskbc .sub-left-menu a:hover,
+.cskbc .sub-left-menu a.is-active {
+  background: #d9d9d9;
+  border-color: #d9d9d9;
+  color: #000;
+}
+
+/* ---- title bar (awd/conTitle/005) ---- */
+.sub-contitle {
+  border-bottom: 1px solid #ddd;
+  font-family: "Nanum Gothic", sans-serif;
+}
+.sub-contitle-loc {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 15px;
+  color: #4f4f4f;
+}
+.cskbc .sub-contitle-loc a {
+  color: #4f4f4f;
+}
+.sub-contitle-loc img {
+  vertical-align: middle;
+  margin-bottom: 3px;
+}
+.sub-contitle-tit {
+  margin: 10px 0;
+  font-size: 30px;
+  font-weight: 600;
+  color: #000;
+  line-height: normal;
+}
+
+/* ---- tablet/mobile breadcrumb (awd/headMenu/008) ---- */
+.sub-headmenu {
+  padding: 0 15px 20px;
+}
+.sub-headmenu-bar {
+  display: flex;
+  align-items: center;
+  height: 43px;
+  border: 1px solid #dedede;
+  background: #ffa801;
+  color: #fff;
+  font-family: "Nanum Gothic", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+.sub-headmenu-home {
+  display: block;
+  width: 50px;
+  height: 43px;
+  flex: none;
+}
+.sub-headmenu-home img {
+  margin: 0 0 0 15px;
+}
+.sub-headmenu-arrow {
+  flex: none;
+}
+.sub-headmenu-item {
+  position: relative;
+  height: 43px;
+  padding: 0 20px 0 15px;
+}
+.sub-headmenu-item button {
+  height: 43px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.sub-headmenu-layer {
+  position: absolute;
+  top: 43px;
+  left: -23px;
+  z-index: 100;
+  min-width: 100px;
+  border: 1px solid #dedede;
+  border-bottom: none;
+  background: #fff;
+  font-weight: normal;
+  white-space: nowrap;
+}
+.cskbc .sub-headmenu-layer a {
+  display: block;
+  padding: 10px;
+  border-bottom: 1px solid #dedede;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.2;
+}
+.cskbc .sub-headmenu-layer a:hover {
+  background: #dedede;
+  color: #333;
+}
+
+/* ---- page-builder content (awcDisplay) ---- */
+.awc-base {
+  position: relative;
+  overflow: hidden;
+}
+.awc-bg {
+  position: absolute;
+  z-index: 0;
+}
+.awc-M {
+  display: none;
+}
+.awc-empty {
+  min-height: 400px;
+}
+@media (min-width: 481px) and (max-width: 1020px) {
+  .awc-P {
+    zoom: 0.9625; /* 800 → 770 */
+  }
+}
+@media (max-width: 480px) {
+  .awc-P {
+    display: none;
+  }
+  .awc-M {
+    display: block;
+    zoom: 0.925; /* 400 → 370 */
+  }
+}
+
+/* ---- boards (anyboard skin001, color C02) ---- */
+.md-board {
+  font-family: "Nanum Gothic", sans-serif;
+  color: #666;
+}
+.md-board-total {
+  margin: 0 0 10px !important;
+  font-size: 13px;
+  color: #666;
+}
+.md-empty {
+  padding: 60px 0;
+  border-top: 2px solid #4b89dc;
+  border-bottom: 1px solid #e5e5e5;
+  text-align: center;
+  font-size: 14px;
+}
+
+.jmboardskin1 {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.jmboardskin1 col.jNum {
+  width: 70px;
+}
+.jmboardskin1 col.jWriter {
+  width: 90px;
+}
+.jmboardskin1 col.jDate {
+  width: 100px;
+}
+.jmboardskin1 col.jView {
+  width: 70px;
+}
+.jmboardskin1 th {
+  padding: 10px;
+  border-top: 2px solid #4b89dc;
+  border-bottom: 1px solid #e5e5e5;
+  background: #fafafa url("/sites/cskbc/core/anyboard/skin001/images/C01/borderLine.gif") right no-repeat;
+  font-size: 15px;
+  font-weight: normal;
+  color: #333;
+}
+.jmboardskin1 th:last-child {
+  background-image: none;
+}
+.jmboardskin1 td {
+  padding: 10px;
+  line-height: 1.6;
+  border-bottom: 1px solid #e5e5e5;
+  text-align: center;
+  word-break: break-all;
+  color: #666;
+}
+.jmboardskin1 td.jSubject {
+  text-align: left;
+}
+.cskbc .jmboardskin1 td.jSubject a {
+  color: #333;
+}
+.cskbc .jmboardskin1 td.jSubject a:hover {
+  text-decoration: underline;
+}
+.jmboardskin1 .jMobileMeta {
+  display: none;
+}
+
+.md-paging {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 30px;
+}
+.cskbc .md-paging-box {
+  display: inline-block;
+  min-width: 20px;
+  height: 20px;
+  line-height: 18px;
+  padding: 0 4px;
+  border: 1px solid #d2d2d2;
+  font-size: 13px;
+  text-align: center;
+  color: #666;
+}
+.cskbc .md-paging-box:hover {
+  border-color: #4b89dc;
+}
+.md-paging-arrow {
+  background: #fafafa;
+}
+.cskbc .md-paging-count {
+  background: #4b89dc;
+  border-color: #2d75d6;
+  color: #fff;
+}
+.cskbc .md-paging-text {
+  display: inline-block;
+  height: 20px;
+  line-height: 18px;
+  padding: 0 5px;
+  border: 1px solid #d2d2d2;
+  font-size: 13px;
+  color: #333;
+}
+
+/* album */
+.md-album-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 2px solid #4b89dc;
+  border-bottom: 1px solid #d2d2d2;
+}
+.md-album-cell {
+  width: 33.2%;
+  padding: 0 2.5%;
+  text-align: center;
+}
+.md-photo-area {
+  position: relative;
+  display: block;
+  aspect-ratio: 254 / 150;
+  overflow: hidden;
+  border: 1px solid #d2d2d2;
+}
+.md-photo-image {
+  position: absolute;
+  inset: 0;
+  background: #f4f4f4 center / cover no-repeat;
+}
+.md-photo-caption {
+  position: absolute;
+  inset: 0;
+  display: none;
+  padding: 15px;
+  background: url("/sites/cskbc/core/anyboard/skin001/images/public/layerBG.png");
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+}
+.md-photo-area:hover .md-photo-caption {
+  display: block;
+}
+.cskbc .md-photo-sbj {
+  display: block;
+  height: 40px;
+  line-height: 40px;
+  overflow: hidden;
+  font-size: 15px;
+  color: #666;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cskbc .md-photo-sbj:hover {
+  font-weight: 600;
+}
+
+/* webzine */
+.md-webzine-con {
+  display: flex;
+  margin: 30px 0;
+}
+.md-webzine-con:first-child {
+  margin-top: 0;
+  border-top: 2px solid #4b89dc;
+  padding-top: 20px;
+}
+.md-webzine-photo {
+  display: block;
+  width: 32%;
+  margin-right: 3%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  flex: none;
+}
+.md-webzine-photo span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #f4f4f4 center no-repeat;
+}
+.md-webzine-text {
+  width: 65%;
+}
+.md-webzine-sbj {
+  padding: 5px 0 !important;
+  border-bottom: 1px solid #666;
+}
+.cskbc .md-webzine-sbj a {
+  font-size: 18px;
+  font-weight: bold;
+  color: #666;
+}
+.cskbc .md-webzine-sbj a:hover {
+  color: #2d75d6;
+}
+.md-wz-ssbj {
+  padding: 10px 10px 0 !important;
+  font-size: 14px;
+  color: #666;
+}
+.md-webzine-excerpt {
+  padding: 0 10px 10px !important;
+  border-bottom: 1px solid #d2d2d2;
+}
+.cskbc .md-webzine-excerpt a {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #999;
+}
+
+/* post */
+.md-view {
+  margin-top: 10px;
+  border-bottom: 2px solid #4b89dc;
+  font-family: "Nanum Gothic", sans-serif;
+}
+.md-view-sbj {
+  margin: 0;
+  padding: 10px;
+  background: #4b89dc;
+  color: #fff;
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 1.6;
+}
+.md-view-date {
+  padding: 10px !important;
+  border-bottom: 1px solid #d2d2d2;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #666;
+}
+.md-view-line {
+  margin: 0 5px;
+  font-size: 13px;
+}
+.md-view-cont {
+  display: flow-root;
+  min-height: 200px;
+  padding: 10px;
+  border-bottom: 1px solid #d2d2d2;
+  color: #000;
+  font-size: 14px;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+.md-view-cont img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+.md-view-cont iframe {
+  max-width: 100%;
+}
+.md-view-cont p,
+.md-view-cont ul,
+.md-view-cont ol {
+  margin: revert;
+  padding: revert;
+}
+.md-view-cont a {
+  color: #2d75d6 !important;
+  text-decoration: underline !important;
+}
+.md-view-nav {
+  border-bottom: 1px solid #d2d2d2;
+  font-size: 14px;
+}
+.md-view-nav p {
+  display: flex;
+  gap: 20px;
+  padding: 10px !important;
+}
+.md-view-nav p + p {
+  border-top: 1px solid #e5e5e5;
+}
+.md-view-nav span {
+  flex: none;
+  width: 50px;
+  color: #333;
+  font-weight: 600;
+}
+.cskbc .md-view-nav a {
+  overflow: hidden;
+  color: #666;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.md-view-nav em {
+  color: #999;
+  font-style: normal;
+}
+.md-view-btns {
+  padding: 15px 0 !important;
+  text-align: right;
+}
+.cskbc .md-btn {
+  display: inline-block;
+  padding: 4px 20px;
+  border: 1px solid #2d75d6;
+  border-radius: 3px;
+  background: #4b89dc;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.cskbc .md-btn:hover {
+  background: #2d75d6;
+}
+
+/* ---- sermons / videos (vod skin004) ---- */
+.jm-vod-list {
+  margin-top: 10px;
+  border-top: 1px solid #3774c5;
+  border-bottom: 1px solid #3774c5;
+}
+.jm-vod-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.jm-vod-list tr:last-child td {
+  border-bottom: none;
+}
+.jm-vod-list th {
+  padding: 15px;
+  background: #f8f8f8;
+  color: #3774c5;
+  font-size: 13px;
+  font-weight: normal;
+}
+.jm-vod-list td {
+  padding: 15px 0;
+  border-bottom: 1px solid #e5e5e5;
+  color: #666;
+  font-size: 13px;
+  text-align: center;
+}
+.jm-vod-list .tdNum,
+.jm-vod-list .thNum {
+  white-space: nowrap;
+}
+.jm-vod-list td.jmBroadSubject {
+  text-align: left;
+}
+.cskbc .jm-vod-list .jmBroadSubject a {
+  display: block;
+  color: #333;
+  font-size: 15px;
+}
+.cskbc .jm-vod-list .jmBroadSubject a:hover {
+  text-decoration: underline;
+}
+.jm-vod-list .jmUnhidden {
+  display: none;
+}
+.jm-vod-list .jmHidden2 > p {
+  width: 100px;
+  margin: 0 auto;
+}
+.jm-vod-list .jmHidden3 > p {
+  width: 80px;
+  margin: 0 auto;
+}
+.jm-vod-list .jmHidden5 a {
+  display: inline-block;
+  padding: 3px 5px;
+  margin-bottom: 4px;
+  border: 1px solid #3774c5;
+  background-color: #4a89dc;
+  line-height: 0;
+}
+
+.jm-vod-view {
+  font-family: "Nanum Gothic", sans-serif;
+}
+.jm-vod-top {
+  display: flex;
+  gap: 10px;
+}
+.jm-vod-player {
+  flex: 1;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #d2d2d2;
+  background: #000;
+}
+.jm-vod-player iframe,
+.jm-vod-player img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+.jm-vod-right {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  flex: none;
+  border: 1px solid #d2d2d2;
+}
+.jm-vod-right > p {
+  padding: 8px 10px !important;
+  border-bottom: 1px solid #d2d2d2;
+  font-size: 15px;
+  color: #333;
+}
+.jm-vod-right ul {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  list-style: none;
+}
+.cskbc .jm-vod-right a {
+  display: flex;
+  gap: 6px;
+  padding: 6px 8px;
+  color: #999;
+  font-size: 11px;
+  line-height: 1.3;
+}
+.jm-vod-right li.is-active a,
+.jm-vod-right a:hover {
+  background: #f3f3f3;
+}
+.jm-vod-right img,
+.jm-vod-nothumb {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  object-fit: cover;
+  background: #eee;
+}
+.jm-vod-right a > span {
+  min-width: 0;
+  overflow: hidden;
+}
+.jm-vod-right b {
+  display: block;
+  overflow: hidden;
+  color: #333;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.jm-vod-info {
+  padding: 15px 0;
+  border-bottom: 1px solid #d2d2d2;
+}
+.jm-vod-info h2 {
+  margin: 0 0 15px;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+}
+.jm-vod-info p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.jm-vod-btns {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  padding: 15px 0 !important;
+}
+.jm-vod-btns a {
+  display: inline-block;
+  padding: 4px;
+  border: 1px solid #3774c5;
+  background-color: #4a89dc;
+  line-height: 0;
+}
+
+/* ---- staff (people skin002, color C01) ---- */
+.md-people {
+  font-family: "Nanum Gothic", sans-serif;
+}
+.md-people-category {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 10px;
+  border-top: 3px solid #666;
+  border-bottom: 1px solid #666;
+}
+.md-people-category > span {
+  display: inline-flex;
+  align-items: center;
+}
+.cskbc .md-people-category a {
+  color: #666;
+  font-size: 15px;
+}
+.cskbc .md-people-category a:hover {
+  color: #333;
+  font-weight: 600;
+}
+.md-people-bar {
+  display: inline-block;
+  width: 1px;
+  height: 11px;
+  margin: 0 14px;
+  background: #ccc;
+}
+.md-people-cat {
+  display: flex;
+  align-items: center;
+  margin: 30px 0 0;
+  color: #666;
+  font-size: 13px;
+  font-weight: normal;
+  scroll-margin-top: 20px;
+}
+.md-people-bullet {
+  width: 13px;
+  height: 13px;
+  margin-right: 4px;
+  border-radius: 2px;
+  background: #666;
+}
+.md-person {
+  display: flex;
+  margin-top: 10px;
+  border: 1px solid #dadada;
+  background: url("/sites/cskbc/core/module/people/skin002/images/box_bg.jpg") left top repeat-y;
+}
+.md-person-photo {
+  flex: none;
+  width: 160px;
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #dadada;
+  background: #fff;
+  box-sizing: content-box;
+}
+.md-person-photo p {
+  aspect-ratio: 3 / 4;
+  background: transparent center / cover no-repeat;
+}
+.md-person-info {
+  flex: auto;
+  padding: 30px 20px;
+}
+.md-person-name {
+  height: 33px;
+  color: #222;
+  font-size: 20px;
+  font-weight: 600;
+}
+.md-person-etc {
+  margin-top: 7px !important;
+  color: #666;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+/* ---- directions (map skin001) ---- */
+.md-location {
+  margin: 20px 0;
+  font-family: "Nanum Gothic", sans-serif;
+}
+.md-map {
+  height: 450px;
+  border: 1px solid #bcbcbc;
+  overflow: hidden;
+}
+.md-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.md-map-row {
+  display: flex;
+  align-items: center;
+  min-height: 55px;
+  border-bottom: 1px solid #d2d2d2;
+}
+.md-map-row:first-of-type {
+  margin-top: 10px;
+}
+.md-map-tit {
+  padding: 10px 0 10px 50px;
+  background: no-repeat 0 center;
+  color: #666;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.md-map-tit p {
+  width: 200px;
+}
+.md-map-con {
+  flex-grow: 1;
+  color: #666;
+}
+.md-map-con p {
+  padding: 15px 0 !important;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.cskbc .md-map-con a {
+  color: #666;
+}
+
+/* ---- tablet/mobile adjustments (source breakpoints 799 / 700 / 480) ---- */
+@media (max-width: 1020px) {
+  .jm-vod-list .jmHidden1,
+  .jm-vod-list .jmHidden2,
+  .jm-vod-list .jmHidden3,
+  .jm-vod-list .jmHidden5 {
+    display: none;
+  }
+  .jm-vod-list .jmUnhidden {
+    display: block;
+    padding-top: 5px;
+    font-size: 13px;
+  }
+  .jm-vod-list .jmUnhidden p {
+    display: inline-block;
+    max-width: 110px;
+    padding-right: 15px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: top;
+  }
+  .jm-vod-top {
+    display: block;
+  }
+  .jm-vod-right {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .jmboardskin1 thead,
+  .jmboardskin1 col,
+  .jmboardskin1 .jNum,
+  .jmboardskin1 .jWriter,
+  .jmboardskin1 .jDate,
+  .jmboardskin1 .jView {
+    display: none;
+  }
+  .jmboardskin1 tbody tr:first-child td {
+    border-top: 2px solid #4b89dc;
+  }
+  .jmboardskin1 .jMobileMeta {
+    display: block;
+    margin-top: 4px !important;
+    font-size: 12px;
+    color: #999;
+  }
+  .jmboardskin1 .jMobileMeta i {
+    margin: 0 5px;
+    font-style: normal;
+  }
+  .md-album-cell {
+    width: 49.9%;
+  }
+  .md-webzine-photo {
+    min-height: 110px;
+  }
+  .md-webzine-sbj {
+    padding-top: 0 !important;
+  }
+  .md-person {
+    background-image: url("/sites/cskbc/core/module/people/skin002/images/box_bg_m.jpg");
+  }
+  .md-person-photo {
+    width: 110px;
+    margin: 10px;
+    padding: 5px;
+  }
+  .md-person-info {
+    padding: 15px 10px;
+  }
+  .md-map {
+    height: 300px;
+  }
+  .md-map-row {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #e5e5e5;
+    background: #fbfbfb;
+  }
+  .md-map-tit {
+    font-size: 18px;
+  }
+  .md-map-con p {
+    padding: 2% !important;
+    border: 1px solid #d2d2d2;
+    border-radius: 5px;
+    background: #fff;
+    font-size: 13px;
+  }
+}
